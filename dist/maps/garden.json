@@ -1,0 +1,2635 @@
+{
+  "id": "garden",
+  "title": "Забытый сад",
+  "requiredLevel": 1,
+  "grid": {
+    "cols": 22,
+    "rows": 20,
+    "tileWidth": 64,
+    "tileHeight": 32,
+    "coordinateConvention": "c=column,r=row (0-indexed); x=(c-r)*32,y=(c+r)*16 before camera offset"
+  },
+  "legend": {
+    ".": {
+      "asset": "plain_grass_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/plain_grass_tile.png"
+    },
+    "*": {
+      "asset": "flowered_grass_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/flowered_grass_tile.png"
+    },
+    "p": {
+      "asset": "pathway_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/pathway_tile.png"
+    },
+    "r": {
+      "asset": "stone_path_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/stone_path_tile.png"
+    },
+    "b": {
+      "asset": "bare_soil_tile",
+      "walkable": true,
+      "plot": true,
+      "assetPath": "assets/environment/sprites/bare_soil_tile.png"
+    },
+    "w": {
+      "asset": "plain_water_tile",
+      "walkable": false,
+      "assetPath": "assets/environment/sprites/plain_water_tile.png"
+    },
+    "~": {
+      "asset": "lily_water_tile",
+      "walkable": false,
+      "assetPath": "assets/environment/sprites/lily_water_tile.png"
+    },
+    "=": {
+      "asset": "plain_water_tile",
+      "walkable": true,
+      "bridge": true,
+      "assetPath": "assets/environment/sprites/plain_water_tile.png"
+    },
+    "d": {
+      "asset": "plain_grass_tile",
+      "assetPath": "assets/environment/sprites/plain_grass_tile.png",
+      "walkable": true,
+      "visual": "A soft earthen garden aisle; no cobblestone tiles."
+    }
+  },
+  "spawn": {
+    "c": 10,
+    "r": 11
+  },
+  "theme": {
+    "ground": "green",
+    "tint": "#ffffff",
+    "light": "warm",
+    "ambient": "birds"
+  },
+  "description": "Дом, крыльцо и лавка образуют левую часть сада. Поляна героини отделяет их от цветника 3×3. От крыльца тропа расходится к воде и к арке; мост пересекает узкий рукав озера.",
+  "terrain": [
+    ".*....*....*....*....*",
+    "......................",
+    "......................",
+    ".............p........",
+    ".*....*....*p...*....*",
+    "...........pp.........",
+    "...........pbdbdb.....",
+    ".......p...pddddd.....",
+    ".*....*p...pbdbdb....*",
+    "........p..pddddd.....",
+    ".........pppbdbdb.....",
+    "......p....p..........",
+    ".*....*ppppp....*....*",
+    ".........pp...........",
+    "..........p...........",
+    "..........p...........",
+    ".*....*.w.=*....*....*",
+    "........ww=w~.........",
+    ".......ww~p...........",
+    ".......www.pp........."
+  ],
+  "objects": [
+    {
+      "id": "home",
+      "asset": "cottage",
+      "cell": {
+        "c": 6,
+        "r": 13
+      },
+      "kind": "building",
+      "collisionCells": [
+        {
+          "c": 3,
+          "r": 11
+        },
+        {
+          "c": 3,
+          "r": 12
+        },
+        {
+          "c": 3,
+          "r": 13
+        },
+        {
+          "c": 3,
+          "r": 14
+        },
+        {
+          "c": 4,
+          "r": 11
+        },
+        {
+          "c": 4,
+          "r": 12
+        },
+        {
+          "c": 4,
+          "r": 13
+        },
+        {
+          "c": 4,
+          "r": 14
+        },
+        {
+          "c": 5,
+          "r": 11
+        },
+        {
+          "c": 5,
+          "r": 12
+        },
+        {
+          "c": 5,
+          "r": 13
+        },
+        {
+          "c": 5,
+          "r": 14
+        },
+        {
+          "c": 6,
+          "r": 11
+        },
+        {
+          "c": 6,
+          "r": 12
+        },
+        {
+          "c": 6,
+          "r": 13
+        },
+        {
+          "c": 6,
+          "r": 14
+        }
+      ],
+      "displaySize": [
+        197,
+        188
+      ],
+      "visual": "Cottage on upper-left, entrance faces courtyard. Keep footprint distinct from roof/foliage.",
+      "assetPath": "assets/environment/sprites/cottage.png"
+    },
+    {
+      "id": "starter_chest",
+      "asset": "starter_chest",
+      "cell": {
+        "c": 8,
+        "r": 11
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 8,
+          "r": 11
+        }
+      ],
+      "displaySize": [
+        39,
+        37
+      ],
+      "action": "open_starter_chest",
+      "approach": {
+        "c": 8,
+        "r": 12
+      },
+      "assetPath": "assets/environment/sprites/starter_chest.png"
+    },
+    {
+      "id": "rest_bench",
+      "asset": "garden_bench",
+      "cell": {
+        "c": 8,
+        "r": 14
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 8,
+          "r": 14
+        }
+      ],
+      "displaySize": [
+        94,
+        67
+      ],
+      "action": "rest",
+      "approach": {
+        "c": 9,
+        "r": 14
+      },
+      "assetPath": "assets/environment/sprites/garden_bench.png"
+    },
+    {
+      "id": "shop",
+      "asset": "wheelbarrow",
+      "cell": {
+        "c": 7,
+        "r": 8
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 7,
+          "r": 8
+        }
+      ],
+      "displaySize": [
+        54,
+        46
+      ],
+      "action": "open_shop",
+      "approach": {
+        "c": 8,
+        "r": 8
+      },
+      "assetPath": "assets/environment/expansion/wheelbarrow.png"
+    },
+    {
+      "id": "order_mailbox",
+      "asset": "mailbox",
+      "cell": {
+        "c": 8,
+        "r": 15
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 8,
+          "r": 15
+        }
+      ],
+      "displaySize": [
+        36,
+        49
+      ],
+      "action": "timed_order",
+      "approach": {
+        "c": 9,
+        "r": 15
+      },
+      "assetPath": "assets/environment/expansion/mailbox.png"
+    },
+    {
+      "id": "craft_table",
+      "asset": "picnic_table",
+      "cell": {
+        "c": 17,
+        "r": 13
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 17,
+          "r": 13
+        }
+      ],
+      "displaySize": [
+        71,
+        55
+      ],
+      "action": "open_crafting",
+      "approach": {
+        "c": 16,
+        "r": 13
+      },
+      "assetPath": "assets/environment/expansion/picnic_table.png"
+    },
+    {
+      "id": "well",
+      "asset": "wishing_well",
+      "cell": {
+        "c": 10,
+        "r": 14
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 10,
+          "r": 14
+        }
+      ],
+      "displaySize": [
+        64,
+        69
+      ],
+      "action": "refill_or_rest",
+      "approach": {
+        "c": 10,
+        "r": 13
+      },
+      "assetPath": "assets/environment/expansion/wishing_well.png"
+    },
+    {
+      "id": "garden_bridge",
+      "asset": "wooden_bridge",
+      "cell": {
+        "c": 10,
+        "r": 17
+      },
+      "kind": "bridge",
+      "collisionCells": [],
+      "displaySize": [
+        175,
+        124
+      ],
+      "visual": "Bridge deck centered at c=9,r=16 across 3 water cells r=15–17. Render at water surface aligned to projected row axis; no collider. Do not mask bridge with shore.",
+      "assetPath": "assets/environment/sprites/wooden_bridge.png"
+    },
+    {
+      "id": "gate_meadow",
+      "asset": "stone_arch",
+      "cell": {
+        "c": 13,
+        "r": 3
+      },
+      "kind": "portal",
+      "collisionCells": [
+        {
+          "c": 13,
+          "r": 3
+        }
+      ],
+      "displaySize": [
+        155,
+        146
+      ],
+      "action": "travel",
+      "approach": {
+        "c": 13,
+        "r": 4
+      },
+      "assetPath": "assets/environment/sprites/stone_arch.png"
+    },
+    {
+      "id": "garden_sakura",
+      "asset": "sakura_tree",
+      "cell": {
+        "c": 10,
+        "r": 7
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 10,
+          "r": 7
+        }
+      ],
+      "displaySize": [
+        158,
+        150
+      ],
+      "assetPath": "assets/environment/sprites/sakura_tree.png"
+    },
+    {
+      "id": "garden_ltree",
+      "asset": "green_tree",
+      "cell": {
+        "c": 2,
+        "r": 7
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 2,
+          "r": 7
+        }
+      ],
+      "displaySize": [
+        180,
+        158
+      ],
+      "assetPath": "assets/environment/sprites/green_tree.png"
+    },
+    {
+      "id": "garden_rtree",
+      "asset": "green_tree",
+      "cell": {
+        "c": 18,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 18,
+          "r": 3
+        }
+      ],
+      "displaySize": [
+        170,
+        174
+      ],
+      "assetPath": "assets/environment/sprites/green_tree.png"
+    },
+    {
+      "id": "garden_sakura2",
+      "asset": "sakura_tree",
+      "cell": {
+        "c": 0,
+        "r": 9
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 0,
+          "r": 9
+        }
+      ],
+      "displaySize": [
+        108,
+        116
+      ],
+      "assetPath": "assets/environment/sprites/sakura_tree.png"
+    },
+    {
+      "id": "garden_willow",
+      "asset": "willow_tree",
+      "cell": {
+        "c": 2,
+        "r": 18
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 2,
+          "r": 18
+        }
+      ],
+      "displaySize": [
+        161,
+        153
+      ],
+      "assetPath": "assets/environment/expansion/willow_tree.png"
+    },
+    {
+      "id": "garden_lantern",
+      "asset": "lantern_post",
+      "cell": {
+        "c": 6,
+        "r": 15
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 6,
+          "r": 15
+        }
+      ],
+      "displaySize": [
+        46,
+        74
+      ],
+      "assetPath": "assets/environment/sprites/lantern_post.png"
+    },
+    {
+      "id": "garden_barrel",
+      "asset": "barrel",
+      "cell": {
+        "c": 7,
+        "r": 12
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 7,
+          "r": 12
+        }
+      ],
+      "displaySize": [
+        38,
+        43
+      ],
+      "assetPath": "assets/environment/sprites/barrel.png"
+    },
+    {
+      "id": "garden_fence1",
+      "asset": "fence",
+      "cell": {
+        "c": 18,
+        "r": 6
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 18,
+          "r": 6
+        }
+      ],
+      "displaySize": [
+        71,
+        49
+      ],
+      "assetPath": "assets/environment/sprites/fence.png"
+    },
+    {
+      "id": "garden_fence2",
+      "asset": "fence",
+      "cell": {
+        "c": 18,
+        "r": 7
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 18,
+          "r": 7
+        }
+      ],
+      "displaySize": [
+        71,
+        49
+      ],
+      "assetPath": "assets/environment/sprites/fence.png"
+    },
+    {
+      "id": "garden_fence3",
+      "asset": "fence",
+      "cell": {
+        "c": 18,
+        "r": 8
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 18,
+          "r": 8
+        }
+      ],
+      "displaySize": [
+        71,
+        49
+      ],
+      "assetPath": "assets/environment/sprites/fence.png"
+    },
+    {
+      "id": "garden_bush1",
+      "asset": "flowering_bush",
+      "cell": {
+        "c": 13,
+        "r": 15
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 13,
+          "r": 15
+        }
+      ],
+      "displaySize": [
+        94,
+        76
+      ],
+      "assetPath": "assets/environment/sprites/flowering_bush.png"
+    },
+    {
+      "id": "garden_bush2",
+      "asset": "pink_bush",
+      "cell": {
+        "c": 3,
+        "r": 15
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 3,
+          "r": 15
+        }
+      ],
+      "displaySize": [
+        75,
+        60
+      ],
+      "assetPath": "assets/environment/sprites/pink_bush.png"
+    },
+    {
+      "id": "garden_trellis",
+      "asset": "rose_trellis",
+      "cell": {
+        "c": 16,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 16,
+          "r": 3
+        }
+      ],
+      "displaySize": [
+        71,
+        64
+      ],
+      "assetPath": "assets/environment/expansion/rose_trellis.png"
+    },
+    {
+      "id": "garden_bird",
+      "asset": "birdhouse",
+      "cell": {
+        "c": 4,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 4,
+          "r": 3
+        }
+      ],
+      "displaySize": [
+        36,
+        55
+      ],
+      "assetPath": "assets/environment/expansion/birdhouse.png"
+    },
+    {
+      "id": "garden_rock",
+      "asset": "rock_cluster",
+      "cell": {
+        "c": 11,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 11,
+          "r": 3
+        }
+      ],
+      "displaySize": [
+        57,
+        47
+      ],
+      "assetPath": "assets/environment/sprites/rock_cluster.png"
+    },
+    {
+      "id": "garden_hedge",
+      "asset": "round_hedge",
+      "cell": {
+        "c": 20,
+        "r": 11
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 20,
+          "r": 11
+        }
+      ],
+      "displaySize": [
+        96,
+        79
+      ],
+      "assetPath": "assets/environment/expansion/round_hedge.png"
+    },
+    {
+      "id": "garden_sign",
+      "asset": "signpost",
+      "cell": {
+        "c": 14,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [],
+      "displaySize": [
+        35,
+        48
+      ],
+      "assetPath": "assets/environment/sprites/signpost.png"
+    },
+    {
+      "id": "garden_weed1",
+      "asset": "weeds",
+      "cell": {
+        "c": 7,
+        "r": 15
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        33,
+        23
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": null,
+        "toolId": "pruning_shears",
+        "quantity": 0,
+        "respawnSeconds": 0,
+        "restorationFirstClear": true,
+        "xp": 3
+      },
+      "approach": {
+        "c": 7,
+        "r": 16
+      },
+      "assetPath": "assets/environment/sprites/weeds.png"
+    },
+    {
+      "id": "garden_weed2",
+      "asset": "weeds",
+      "cell": {
+        "c": 12,
+        "r": 13
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        35,
+        25
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": null,
+        "toolId": "pruning_shears",
+        "quantity": 0,
+        "respawnSeconds": 0,
+        "restorationFirstClear": true,
+        "xp": 3
+      },
+      "approach": {
+        "c": 13,
+        "r": 13
+      },
+      "assetPath": "assets/environment/sprites/weeds.png"
+    },
+    {
+      "id": "garden_weed3",
+      "asset": "weeds",
+      "cell": {
+        "c": 15,
+        "r": 13
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        39,
+        25
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": null,
+        "toolId": "pruning_shears",
+        "quantity": 0,
+        "respawnSeconds": 0,
+        "restorationFirstClear": true,
+        "xp": 3
+      },
+      "approach": {
+        "c": 16,
+        "r": 13
+      },
+      "assetPath": "assets/environment/sprites/weeds.png"
+    },
+    {
+      "id": "garden_branch1",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 3,
+        "r": 7
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        31,
+        20
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 0,
+        "restorationFirstClear": true,
+        "xp": 5
+      },
+      "approach": {
+        "c": 3,
+        "r": 8
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "garden_branch2",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 9,
+        "r": 4
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        35,
+        21
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 0,
+        "restorationFirstClear": true,
+        "xp": 5
+      },
+      "approach": {
+        "c": 10,
+        "r": 4
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "garden_branch3",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 19,
+        "r": 8
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        34,
+        21
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 0,
+        "restorationFirstClear": true,
+        "xp": 5
+      },
+      "approach": {
+        "c": 20,
+        "r": 8
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "garden_stone1",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 4,
+        "r": 8
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        30,
+        20
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 0,
+        "restorationFirstClear": true,
+        "xp": 4
+      },
+      "approach": {
+        "c": 5,
+        "r": 8
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "garden_stone2",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 17,
+        "r": 5
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        34,
+        23
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 0,
+        "restorationFirstClear": true,
+        "xp": 4
+      },
+      "approach": {
+        "c": 18,
+        "r": 5
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "garden_stone3",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 14,
+        "r": 16
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        35,
+        24
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 0,
+        "restorationFirstClear": true,
+        "xp": 4
+      },
+      "approach": {
+        "c": 15,
+        "r": 16
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "garden_wood_repeat",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 2,
+        "r": 9
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        34,
+        23
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 55,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 3,
+        "r": 9
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "garden_stone_repeat",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 18,
+        "r": 13
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        34,
+        22
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 65,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 19,
+        "r": 13
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "garden_forage_wood_1",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 5,
+        "r": 7
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        31,
+        20
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 55,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 6,
+        "r": 7
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "garden_forage_wood_2",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 4,
+        "r": 16
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        31,
+        20
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 58,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 5,
+        "r": 16
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "garden_forage_wood_3",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 15,
+        "r": 5
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        31,
+        20
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 61,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 16,
+        "r": 5
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "garden_forage_wood_4",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 16,
+        "r": 15
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        31,
+        20
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 64,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 17,
+        "r": 15
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "garden_forage_stone_1",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 6,
+        "r": 10
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        30,
+        20
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 65,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 7,
+        "r": 10
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "garden_forage_stone_2",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 11,
+        "r": 4
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        30,
+        20
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 68,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 12,
+        "r": 4
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "garden_forage_stone_3",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 12,
+        "r": 16
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        30,
+        20
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 71,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 13,
+        "r": 16
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "garden_forage_stone_4",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 19,
+        "r": 14
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        30,
+        20
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 74,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 20,
+        "r": 14
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    }
+  ],
+  "plots": [
+    {
+      "id": "garden_plot_01",
+      "cell": {
+        "c": 12,
+        "r": 6
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 13,
+        "r": 6
+      }
+    },
+    {
+      "id": "garden_plot_02",
+      "cell": {
+        "c": 14,
+        "r": 6
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 15,
+        "r": 6
+      }
+    },
+    {
+      "id": "garden_plot_03",
+      "cell": {
+        "c": 16,
+        "r": 6
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 17,
+        "r": 6
+      }
+    },
+    {
+      "id": "garden_plot_04",
+      "cell": {
+        "c": 12,
+        "r": 8
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 13,
+        "r": 8
+      }
+    },
+    {
+      "id": "garden_plot_05",
+      "cell": {
+        "c": 14,
+        "r": 8
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 15,
+        "r": 8
+      }
+    },
+    {
+      "id": "garden_plot_06",
+      "cell": {
+        "c": 16,
+        "r": 8
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 17,
+        "r": 8
+      }
+    },
+    {
+      "id": "garden_plot_07",
+      "cell": {
+        "c": 12,
+        "r": 10
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 13,
+        "r": 10
+      }
+    },
+    {
+      "id": "garden_plot_08",
+      "cell": {
+        "c": 14,
+        "r": 10
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 15,
+        "r": 10
+      }
+    },
+    {
+      "id": "garden_plot_09",
+      "cell": {
+        "c": 16,
+        "r": 10
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 17,
+        "r": 10
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": "gate_meadow",
+      "objectId": "gate_meadow",
+      "cell": {
+        "c": 13,
+        "r": 3
+      },
+      "targetLocation": "meadow",
+      "requiresLevel": 3,
+      "targetSpawn": {
+        "c": 3,
+        "r": 15
+      },
+      "action": "travel",
+      "approach": {
+        "c": 13,
+        "r": 4
+      }
+    }
+  ],
+  "decorZones": [
+    {
+      "c": 8,
+      "r": 7
+    },
+    {
+      "c": 9,
+      "r": 9
+    },
+    {
+      "c": 10,
+      "r": 9
+    },
+    {
+      "c": 14,
+      "r": 13
+    },
+    {
+      "c": 15,
+      "r": 12
+    },
+    {
+      "c": 17,
+      "r": 11
+    },
+    {
+      "c": 18,
+      "r": 11
+    },
+    {
+      "c": 19,
+      "r": 12
+    }
+  ],
+  "visualLayout": {
+    "camera": {
+      "zoom": 1.5,
+      "x": 552,
+      "y": -121
+    },
+    "compositionVersion": 3,
+    "designCanvas": [
+      1280,
+      720
+    ],
+    "zones": {
+      "home": "Open cottage threshold; chest and barrel by the door. The well stands alone at the pond approach, the florist’s bench south of the beds, and the fence follows the eastern garden edge.",
+      "beds": "c12,14,16 × r6,8,10; two-cell planting pitch",
+      "pond": "west margin lake and an east-running spillway",
+      "gate": "c13,r3; north-east stone arch"
+    },
+    "sampleHero": {
+      "c": 11.375,
+      "r": 11.625
+    },
+    "pond": {
+      "waterCellsUseTerrain": true,
+      "outline": [
+        {
+          "c": 6.104,
+          "r": 19.896
+        },
+        {
+          "c": 6.615,
+          "r": 18.427
+        },
+        {
+          "c": 7.115,
+          "r": 17.677
+        },
+        {
+          "c": 7.208,
+          "r": 16.583
+        },
+        {
+          "c": 7.563,
+          "r": 15.979
+        },
+        {
+          "c": 8.021,
+          "r": 15.854
+        },
+        {
+          "c": 8.646,
+          "r": 16.104
+        },
+        {
+          "c": 9.104,
+          "r": 16.354
+        },
+        {
+          "c": 9.458,
+          "r": 16.333
+        },
+        {
+          "c": 9.615,
+          "r": 16.052
+        },
+        {
+          "c": 9.646,
+          "r": 15.771
+        },
+        {
+          "c": 10.042,
+          "r": 15.792
+        },
+        {
+          "c": 10.625,
+          "r": 16.167
+        },
+        {
+          "c": 11.24,
+          "r": 16.51
+        },
+        {
+          "c": 11.729,
+          "r": 16.521
+        },
+        {
+          "c": 12.312,
+          "r": 16.521
+        },
+        {
+          "c": 12.812,
+          "r": 16.771
+        },
+        {
+          "c": 12.875,
+          "r": 17.208
+        },
+        {
+          "c": 12.542,
+          "r": 17.417
+        },
+        {
+          "c": 11.885,
+          "r": 17.323
+        },
+        {
+          "c": 11.135,
+          "r": 17.073
+        },
+        {
+          "c": 10.719,
+          "r": 17.156
+        },
+        {
+          "c": 10.469,
+          "r": 17.406
+        },
+        {
+          "c": 9.99,
+          "r": 17.385
+        },
+        {
+          "c": 9.583,
+          "r": 17.417
+        },
+        {
+          "c": 9.344,
+          "r": 17.573
+        },
+        {
+          "c": 9.312,
+          "r": 18.021
+        },
+        {
+          "c": 9.573,
+          "r": 18.635
+        },
+        {
+          "c": 9.833,
+          "r": 19.167
+        },
+        {
+          "c": 10.135,
+          "r": 19.573
+        },
+        {
+          "c": 10.542,
+          "r": 19.833
+        },
+        {
+          "c": 11.219,
+          "r": 19.906
+        },
+        {
+          "c": 11.948,
+          "r": 20.219
+        },
+        {
+          "c": 12.469,
+          "r": 20.823
+        },
+        {
+          "c": 13.198,
+          "r": 21.135
+        },
+        {
+          "c": 14.135,
+          "r": 22.281
+        },
+        {
+          "c": 12.062,
+          "r": 25.729
+        }
+      ],
+      "bridgeCells": [
+        {
+          "c": 10,
+          "r": 16
+        },
+        {
+          "c": 10,
+          "r": 17
+        }
+      ],
+      "style": "Open lake, irregular inlet, shallow spillway beneath bridge. SW–NE bridge axis.",
+      "bridgeLandings": [
+        {
+          "c": 10,
+          "r": 15
+        },
+        {
+          "c": 10,
+          "r": 18
+        }
+      ]
+    },
+    "paths": [
+      {
+        "id": "threshold",
+        "centerline": [
+          {
+            "c": 6.458,
+            "r": 11.375
+          },
+          {
+            "c": 7.167,
+            "r": 11.708
+          },
+          {
+            "c": 7.792,
+            "r": 11.833
+          },
+          {
+            "c": 8.562,
+            "r": 12.104
+          },
+          {
+            "c": 9.344,
+            "r": 12.573
+          },
+          {
+            "c": 9.906,
+            "r": 12.594
+          },
+          {
+            "c": 10.312,
+            "r": 12.104
+          },
+          {
+            "c": 10.875,
+            "r": 11.667
+          }
+        ],
+        "widthAtDesignScale": 34
+      },
+      {
+        "id": "bridge",
+        "centerline": [
+          {
+            "c": 9.333,
+            "r": 12.458
+          },
+          {
+            "c": 9.594,
+            "r": 13.198
+          },
+          {
+            "c": 9.844,
+            "r": 13.99
+          },
+          {
+            "c": 9.906,
+            "r": 14.469
+          },
+          {
+            "c": 10.0,
+            "r": 15.042
+          },
+          {
+            "c": 9.938,
+            "r": 15.479
+          },
+          {
+            "c": 9.99,
+            "r": 16.094
+          }
+        ],
+        "widthAtDesignScale": 36
+      },
+      {
+        "id": "east",
+        "centerline": [
+          {
+            "c": 10.771,
+            "r": 11.688
+          },
+          {
+            "c": 11.146,
+            "r": 11.188
+          },
+          {
+            "c": 10.958,
+            "r": 10.25
+          },
+          {
+            "c": 10.896,
+            "r": 9.354
+          },
+          {
+            "c": 10.708,
+            "r": 8.542
+          },
+          {
+            "c": 10.812,
+            "r": 7.646
+          },
+          {
+            "c": 10.667,
+            "r": 6.667
+          },
+          {
+            "c": 10.656,
+            "r": 5.844
+          },
+          {
+            "c": 11.031,
+            "r": 5.177
+          },
+          {
+            "c": 11.583,
+            "r": 4.5
+          },
+          {
+            "c": 12.135,
+            "r": 3.865
+          },
+          {
+            "c": 12.75,
+            "r": 3.292
+          },
+          {
+            "c": 12.792,
+            "r": 2.792
+          }
+        ],
+        "widthAtDesignScale": 23
+      },
+      {
+        "id": "studio",
+        "centerline": [
+          {
+            "c": 10.969,
+            "r": 10.99
+          },
+          {
+            "c": 10.125,
+            "r": 10.208
+          },
+          {
+            "c": 9.292,
+            "r": 9.833
+          },
+          {
+            "c": 8.479,
+            "r": 9.396
+          },
+          {
+            "c": 7.698,
+            "r": 8.927
+          },
+          {
+            "c": 6.781,
+            "r": 8.094
+          },
+          {
+            "c": 6.552,
+            "r": 7.448
+          },
+          {
+            "c": 6.656,
+            "r": 6.719
+          }
+        ],
+        "widthAtDesignScale": 20
+      },
+      {
+        "id": "return",
+        "centerline": [
+          {
+            "c": 10.062,
+            "r": 18.021
+          },
+          {
+            "c": 10.167,
+            "r": 18.625
+          },
+          {
+            "c": 10.771,
+            "r": 19.271
+          },
+          {
+            "c": 11.406,
+            "r": 19.469
+          },
+          {
+            "c": 12.146,
+            "r": 19.479
+          }
+        ],
+        "widthAtDesignScale": 24
+      }
+    ],
+    "framing": [
+      {
+        "asset": "willow_tree",
+        "c": -1.271,
+        "r": 11.562,
+        "displaySize": [
+          180.0,
+          180.0
+        ],
+        "light": "cool shade",
+        "flip": false
+      },
+      {
+        "asset": "green_tree",
+        "c": -0.271,
+        "r": 9.562,
+        "displaySize": [
+          160.0,
+          160.0
+        ],
+        "light": "deep shade",
+        "flip": false
+      },
+      {
+        "asset": "green_tree",
+        "c": 0.906,
+        "r": 7.76,
+        "displaySize": [
+          192.67,
+          192.67
+        ],
+        "light": "deep shade",
+        "flip": false
+      },
+      {
+        "asset": "willow_tree",
+        "c": 2.365,
+        "r": 6.552,
+        "displaySize": [
+          164.67,
+          164.67
+        ],
+        "light": "deep shade",
+        "flip": true
+      },
+      {
+        "asset": "green_tree",
+        "c": 3.854,
+        "r": 5.604,
+        "displaySize": [
+          194.67,
+          194.67
+        ],
+        "light": "deep shade",
+        "flip": true
+      },
+      {
+        "asset": "apple_tree",
+        "c": 5.021,
+        "r": 3.854,
+        "displaySize": [
+          155.33,
+          155.33
+        ],
+        "light": "deep shade",
+        "flip": false
+      },
+      {
+        "asset": "green_tree",
+        "c": 6.938,
+        "r": 2.688,
+        "displaySize": [
+          200.0,
+          200.0
+        ],
+        "light": "deep shade",
+        "flip": true
+      },
+      {
+        "asset": "willow_tree",
+        "c": 8.177,
+        "r": 0.656,
+        "displaySize": [
+          168.0,
+          168.0
+        ],
+        "light": "deep shade",
+        "flip": false
+      },
+      {
+        "asset": "green_tree",
+        "c": 9.667,
+        "r": -0.625,
+        "displaySize": [
+          181.33,
+          181.33
+        ],
+        "light": "deep shade",
+        "flip": false
+      },
+      {
+        "asset": "apple_tree",
+        "c": 11.042,
+        "r": -1.833,
+        "displaySize": [
+          178.0,
+          178.0
+        ],
+        "light": "deep shade",
+        "flip": true
+      },
+      {
+        "asset": "green_tree",
+        "c": 13.375,
+        "r": -2.375,
+        "displaySize": [
+          208.0,
+          208.0
+        ],
+        "light": "cool shade",
+        "flip": true
+      },
+      {
+        "asset": "green_tree",
+        "c": 0.292,
+        "r": 12.292,
+        "displaySize": [
+          144.0,
+          144.0
+        ],
+        "light": "cool shade",
+        "flip": true
+      },
+      {
+        "asset": "green_tree",
+        "c": 3.354,
+        "r": 7.562,
+        "displaySize": [
+          138.67,
+          138.67
+        ],
+        "light": "cool shade",
+        "flip": false
+      },
+      {
+        "asset": "willow_tree",
+        "c": 8.0,
+        "r": 2.833,
+        "displaySize": [
+          165.33,
+          165.33
+        ],
+        "light": "cool shade",
+        "flip": false
+      },
+      {
+        "asset": "green_tree",
+        "c": 8.927,
+        "r": 1.656,
+        "displaySize": [
+          134.0,
+          134.0
+        ],
+        "light": "cool shade",
+        "flip": false
+      },
+      {
+        "asset": "green_tree",
+        "c": 12.365,
+        "r": -0.615,
+        "displaySize": [
+          167.33,
+          167.33
+        ],
+        "light": "cool shade",
+        "flip": false
+      },
+      {
+        "asset": "willow_tree",
+        "c": 15.354,
+        "r": -0.229,
+        "displaySize": [
+          178.67,
+          178.67
+        ],
+        "light": "cool shade",
+        "flip": false
+      },
+      {
+        "asset": "willow_tree",
+        "c": 4.083,
+        "r": 16.833,
+        "displaySize": [
+          130.67,
+          130.67
+        ],
+        "light": "natural",
+        "flip": true
+      },
+      {
+        "asset": "green_tree",
+        "c": 18.0,
+        "r": 2.917,
+        "displaySize": [
+          145.33,
+          145.33
+        ],
+        "light": "natural",
+        "flip": false
+      },
+      {
+        "asset": "green_tree",
+        "c": 23.812,
+        "r": 8.979,
+        "displaySize": [
+          152.0,
+          152.0
+        ],
+        "light": "natural",
+        "flip": false
+      },
+      {
+        "asset": "sakura_tree",
+        "c": 12.625,
+        "r": 24.083,
+        "displaySize": [
+          138.0,
+          138.0
+        ],
+        "light": "natural",
+        "flip": false
+      },
+      {
+        "asset": "willow_tree",
+        "c": 27.229,
+        "r": 10.312,
+        "displaySize": [
+          171.33,
+          171.33
+        ],
+        "light": "natural",
+        "flip": false
+      }
+    ],
+    "borderBeds": [
+      {
+        "center": {
+          "c": 5.708,
+          "r": 15.833
+        },
+        "radiusDesignPx": [
+          100,
+          27
+        ],
+        "count": 7,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 5.771,
+          "r": 14.146
+        },
+        "radiusDesignPx": [
+          62,
+          21
+        ],
+        "count": 7,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 6.385,
+          "r": 10.031
+        },
+        "radiusDesignPx": [
+          34,
+          15
+        ],
+        "count": 5,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 5.167,
+          "r": 7.667
+        },
+        "radiusDesignPx": [
+          84,
+          25
+        ],
+        "count": 6,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 5.385,
+          "r": 4.948
+        },
+        "radiusDesignPx": [
+          65,
+          20
+        ],
+        "count": 6,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 7.583,
+          "r": 3.542
+        },
+        "radiusDesignPx": [
+          84,
+          27
+        ],
+        "count": 9,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 9.375,
+          "r": 2.917
+        },
+        "radiusDesignPx": [
+          78,
+          21
+        ],
+        "count": 9,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 11.323,
+          "r": 3.344
+        },
+        "radiusDesignPx": [
+          42,
+          25
+        ],
+        "count": 8,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 13.844,
+          "r": 2.281
+        },
+        "radiusDesignPx": [
+          43,
+          23
+        ],
+        "count": 8,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 14.375,
+          "r": 0.958
+        },
+        "radiusDesignPx": [
+          69,
+          23
+        ],
+        "count": 7,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 18.625,
+          "r": 3.875
+        },
+        "radiusDesignPx": [
+          57,
+          35
+        ],
+        "count": 6,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 6.854,
+          "r": 17.104
+        },
+        "radiusDesignPx": [
+          59,
+          21
+        ],
+        "count": 6,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 7.667,
+          "r": 16.042
+        },
+        "radiusDesignPx": [
+          33,
+          14
+        ],
+        "count": 4,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 12.01,
+          "r": 16.365
+        },
+        "radiusDesignPx": [
+          41,
+          24
+        ],
+        "count": 5,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 12.906,
+          "r": 15.802
+        },
+        "radiusDesignPx": [
+          66,
+          24
+        ],
+        "count": 9,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 14.073,
+          "r": 14.969
+        },
+        "radiusDesignPx": [
+          44,
+          22
+        ],
+        "count": 5,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 15.74,
+          "r": 14.635
+        },
+        "radiusDesignPx": [
+          64,
+          23
+        ],
+        "count": 6,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 13.0,
+          "r": 20.208
+        },
+        "radiusDesignPx": [
+          66,
+          36
+        ],
+        "count": 7,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 12.667,
+          "r": 21.917
+        },
+        "radiusDesignPx": [
+          65,
+          30
+        ],
+        "count": 9,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 19.865,
+          "r": 10.302
+        },
+        "radiusDesignPx": [
+          63,
+          33
+        ],
+        "count": 9,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 19.938,
+          "r": 8.729
+        },
+        "radiusDesignPx": [
+          59,
+          28
+        ],
+        "count": 6,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 19.552,
+          "r": 6.781
+        },
+        "radiusDesignPx": [
+          63,
+          26
+        ],
+        "count": 9,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 19.656,
+          "r": 5.51
+        },
+        "radiusDesignPx": [
+          35,
+          23
+        ],
+        "count": 5,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 23.469,
+          "r": 9.281
+        },
+        "radiusDesignPx": [
+          90,
+          32
+        ],
+        "count": 10,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 23.521,
+          "r": 10.938
+        },
+        "radiusDesignPx": [
+          91,
+          29
+        ],
+        "count": 10,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 21.177,
+          "r": 13.24
+        },
+        "radiusDesignPx": [
+          64,
+          22
+        ],
+        "count": 6,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 15.74,
+          "r": 18.969
+        },
+        "radiusDesignPx": [
+          93,
+          33
+        ],
+        "count": 11,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 5.823,
+          "r": 16.594
+        },
+        "radiusDesignPx": [
+          59,
+          18
+        ],
+        "count": 7,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 7.125,
+          "r": 16.042
+        },
+        "radiusDesignPx": [
+          66,
+          13
+        ],
+        "count": 9,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 8.365,
+          "r": 15.969
+        },
+        "radiusDesignPx": [
+          30,
+          10
+        ],
+        "count": 4,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 12.479,
+          "r": 15.854
+        },
+        "radiusDesignPx": [
+          52,
+          15
+        ],
+        "count": 7,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 13.833,
+          "r": 15.333
+        },
+        "radiusDesignPx": [
+          46,
+          14
+        ],
+        "count": 6,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 14.688,
+          "r": 14.896
+        },
+        "radiusDesignPx": [
+          49,
+          14
+        ],
+        "count": 6,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 17.042,
+          "r": 14.167
+        },
+        "radiusDesignPx": [
+          66,
+          21
+        ],
+        "count": 8,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 18.312,
+          "r": 13.979
+        },
+        "radiusDesignPx": [
+          64,
+          17
+        ],
+        "count": 6,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 19.396,
+          "r": 14.229
+        },
+        "radiusDesignPx": [
+          73,
+          22
+        ],
+        "count": 7,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 20.625,
+          "r": 11.208
+        },
+        "radiusDesignPx": [
+          58,
+          27
+        ],
+        "count": 8,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 20.99,
+          "r": 9.885
+        },
+        "radiusDesignPx": [
+          73,
+          30
+        ],
+        "count": 11,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 21.531,
+          "r": 8.677
+        },
+        "radiusDesignPx": [
+          81,
+          24
+        ],
+        "count": 9,
+        "palette": 0
+      },
+      {
+        "center": {
+          "c": 20.719,
+          "r": 7.281
+        },
+        "radiusDesignPx": [
+          74,
+          27
+        ],
+        "count": 10,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 22.115,
+          "r": 7.885
+        },
+        "radiusDesignPx": [
+          76,
+          22
+        ],
+        "count": 9,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 11.531,
+          "r": 22.26
+        },
+        "radiusDesignPx": [
+          78,
+          24
+        ],
+        "count": 7,
+        "palette": 1
+      },
+      {
+        "center": {
+          "c": 14.083,
+          "r": 20.792
+        },
+        "radiusDesignPx": [
+          80,
+          22
+        ],
+        "count": 8,
+        "palette": 2
+      },
+      {
+        "center": {
+          "c": 14.76,
+          "r": 19.906
+        },
+        "radiusDesignPx": [
+          73,
+          21
+        ],
+        "count": 9,
+        "palette": 0
+      }
+    ]
+  },
+  "schemaVersion": 1,
+  "plotAppearance": {
+    "unpreparedAsset": "plain_grass_tile",
+    "preparedAsset": "bare_soil_tile",
+    "wateredAsset": "watered_soil_tile",
+    "allInitiallyEmpty": true,
+    "aisleAsset": "plain_grass_tile"
+  },
+  "dynamicPlacement": {
+    "mode": "freeCell",
+    "rules": "src/game/placement.ts",
+    "suggestedSpots": "decorZones",
+    "forbidOccupiedCells": true
+  }
+}

@@ -1,0 +1,1467 @@
+{
+  "description": "BLOOM expansion. 8 additional flowers with seed types, 16 scenery objects, 24 walk frames and 16 action frames. Existing assets retained.",
+  "groups": {
+    "flowers": {
+      "source": "assets/plants/bloom_flowers_expansion_atlas.png",
+      "source_dimensions": [
+        1266,
+        1243
+      ],
+      "sprites": [
+        {
+          "id": "tulip",
+          "file": "assets/plants/expansion/tulip.png",
+          "row": 0,
+          "column": 0,
+          "source_rect": [
+            0,
+            0,
+            315,
+            307
+          ],
+          "width": 271,
+          "height": 265,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "peony",
+          "file": "assets/plants/expansion/peony.png",
+          "row": 0,
+          "column": 1,
+          "source_rect": [
+            315,
+            0,
+            315,
+            307
+          ],
+          "width": 274,
+          "height": 256,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "iris",
+          "file": "assets/plants/expansion/iris.png",
+          "row": 0,
+          "column": 2,
+          "source_rect": [
+            630,
+            0,
+            321,
+            307
+          ],
+          "width": 276,
+          "height": 273,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "poppy",
+          "file": "assets/plants/expansion/poppy.png",
+          "row": 0,
+          "column": 3,
+          "source_rect": [
+            951,
+            0,
+            315,
+            307
+          ],
+          "width": 273,
+          "height": 257,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "forget_me_not",
+          "file": "assets/plants/expansion/forget_me_not.png",
+          "row": 1,
+          "column": 0,
+          "source_rect": [
+            0,
+            307,
+            315,
+            306
+          ],
+          "width": 266,
+          "height": 256,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "cornflower",
+          "file": "assets/plants/expansion/cornflower.png",
+          "row": 1,
+          "column": 1,
+          "source_rect": [
+            315,
+            307,
+            315,
+            306
+          ],
+          "width": 271,
+          "height": 255,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "chrysanthemum",
+          "file": "assets/plants/expansion/chrysanthemum.png",
+          "row": 1,
+          "column": 2,
+          "source_rect": [
+            630,
+            307,
+            321,
+            306
+          ],
+          "width": 276,
+          "height": 253,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "snowdrop",
+          "file": "assets/plants/expansion/snowdrop.png",
+          "row": 1,
+          "column": 3,
+          "source_rect": [
+            951,
+            307,
+            315,
+            306
+          ],
+          "width": 262,
+          "height": 259,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "seed_tulip",
+          "file": "assets/plants/expansion/seed_tulip.png",
+          "row": 2,
+          "column": 0,
+          "source_rect": [
+            0,
+            613,
+            315,
+            308
+          ],
+          "width": 240,
+          "height": 262,
+          "origin": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "seed_peony",
+          "file": "assets/plants/expansion/seed_peony.png",
+          "row": 2,
+          "column": 1,
+          "source_rect": [
+            315,
+            613,
+            315,
+            308
+          ],
+          "width": 241,
+          "height": 262,
+          "origin": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "seed_iris",
+          "file": "assets/plants/expansion/seed_iris.png",
+          "row": 2,
+          "column": 2,
+          "source_rect": [
+            630,
+            613,
+            321,
+            308
+          ],
+          "width": 240,
+          "height": 262,
+          "origin": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "seed_poppy",
+          "file": "assets/plants/expansion/seed_poppy.png",
+          "row": 2,
+          "column": 3,
+          "source_rect": [
+            951,
+            613,
+            315,
+            308
+          ],
+          "width": 241,
+          "height": 262,
+          "origin": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "seed_forget_me_not",
+          "file": "assets/plants/expansion/seed_forget_me_not.png",
+          "row": 3,
+          "column": 0,
+          "source_rect": [
+            0,
+            921,
+            315,
+            322
+          ],
+          "width": 239,
+          "height": 263,
+          "origin": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "seed_cornflower",
+          "file": "assets/plants/expansion/seed_cornflower.png",
+          "row": 3,
+          "column": 1,
+          "source_rect": [
+            315,
+            921,
+            315,
+            322
+          ],
+          "width": 242,
+          "height": 263,
+          "origin": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "seed_chrysanthemum",
+          "file": "assets/plants/expansion/seed_chrysanthemum.png",
+          "row": 3,
+          "column": 2,
+          "source_rect": [
+            630,
+            921,
+            321,
+            322
+          ],
+          "width": 240,
+          "height": 263,
+          "origin": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "seed_snowdrop",
+          "file": "assets/plants/expansion/seed_snowdrop.png",
+          "row": 3,
+          "column": 3,
+          "source_rect": [
+            951,
+            921,
+            315,
+            322
+          ],
+          "width": 241,
+          "height": 263,
+          "origin": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "props": {
+      "source": "assets/environment/bloom_props_expansion_atlas.png",
+      "source_dimensions": [
+        1774,
+        887
+      ],
+      "sprites": [
+        {
+          "id": "greenhouse",
+          "file": "assets/environment/expansion/greenhouse.png",
+          "row": 0,
+          "column": 0,
+          "source_rect": [
+            0,
+            0,
+            443,
+            224
+          ],
+          "width": 300,
+          "height": 217,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "wishing_well",
+          "file": "assets/environment/expansion/wishing_well.png",
+          "row": 0,
+          "column": 1,
+          "source_rect": [
+            443,
+            0,
+            444,
+            224
+          ],
+          "width": 261,
+          "height": 219,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "fountain",
+          "file": "assets/environment/expansion/fountain.png",
+          "row": 0,
+          "column": 2,
+          "source_rect": [
+            887,
+            0,
+            443,
+            224
+          ],
+          "width": 301,
+          "height": 216,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "wheelbarrow",
+          "file": "assets/environment/expansion/wheelbarrow.png",
+          "row": 0,
+          "column": 3,
+          "source_rect": [
+            1330,
+            0,
+            444,
+            224
+          ],
+          "width": 275,
+          "height": 198,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "birdhouse",
+          "file": "assets/environment/expansion/birdhouse.png",
+          "row": 1,
+          "column": 0,
+          "source_rect": [
+            0,
+            224,
+            443,
+            221
+          ],
+          "width": 181,
+          "height": 216,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "mailbox",
+          "file": "assets/environment/expansion/mailbox.png",
+          "row": 1,
+          "column": 1,
+          "source_rect": [
+            443,
+            224,
+            444,
+            221
+          ],
+          "width": 187,
+          "height": 215,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "terracotta_planter",
+          "file": "assets/environment/expansion/terracotta_planter.png",
+          "row": 1,
+          "column": 2,
+          "source_rect": [
+            887,
+            224,
+            443,
+            221
+          ],
+          "width": 253,
+          "height": 170,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "rose_trellis",
+          "file": "assets/environment/expansion/rose_trellis.png",
+          "row": 1,
+          "column": 3,
+          "source_rect": [
+            1330,
+            224,
+            444,
+            221
+          ],
+          "width": 268,
+          "height": 209,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "apple_tree",
+          "file": "assets/environment/expansion/apple_tree.png",
+          "row": 2,
+          "column": 0,
+          "source_rect": [
+            0,
+            445,
+            443,
+            223
+          ],
+          "width": 254,
+          "height": 220,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "willow_tree",
+          "file": "assets/environment/expansion/willow_tree.png",
+          "row": 2,
+          "column": 1,
+          "source_rect": [
+            443,
+            445,
+            444,
+            223
+          ],
+          "width": 246,
+          "height": 221,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "round_hedge",
+          "file": "assets/environment/expansion/round_hedge.png",
+          "row": 2,
+          "column": 2,
+          "source_rect": [
+            887,
+            445,
+            443,
+            223
+          ],
+          "width": 243,
+          "height": 194,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "tree_stump",
+          "file": "assets/environment/expansion/tree_stump.png",
+          "row": 2,
+          "column": 3,
+          "source_rect": [
+            1330,
+            445,
+            444,
+            223
+          ],
+          "width": 259,
+          "height": 166,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "red_mushrooms",
+          "file": "assets/environment/expansion/red_mushrooms.png",
+          "row": 3,
+          "column": 0,
+          "source_rect": [
+            0,
+            668,
+            443,
+            219
+          ],
+          "width": 229,
+          "height": 192,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "orange_flowers",
+          "file": "assets/environment/expansion/orange_flowers.png",
+          "row": 3,
+          "column": 1,
+          "source_rect": [
+            443,
+            668,
+            444,
+            219
+          ],
+          "width": 247,
+          "height": 193,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "picnic_table",
+          "file": "assets/environment/expansion/picnic_table.png",
+          "row": 3,
+          "column": 2,
+          "source_rect": [
+            887,
+            668,
+            443,
+            219
+          ],
+          "width": 335,
+          "height": 212,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "sundial",
+          "file": "assets/environment/expansion/sundial.png",
+          "row": 3,
+          "column": 3,
+          "source_rect": [
+            1330,
+            668,
+            444,
+            219
+          ],
+          "width": 291,
+          "height": 201,
+          "origin": [
+            0.5,
+            1.0
+          ]
+        }
+      ]
+    },
+    "walk": {
+      "source": "assets/characters/bloom_walk_expansion_atlas.png",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "sprites": [
+        {
+          "id": "walk_south_0",
+          "file": "assets/characters/expansion/walk_south_0.png",
+          "row": 0,
+          "column": 0,
+          "source_rect": [
+            0,
+            0,
+            312,
+            244
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_south_1",
+          "file": "assets/characters/expansion/walk_south_1.png",
+          "row": 0,
+          "column": 1,
+          "source_rect": [
+            312,
+            0,
+            241,
+            244
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_south_2",
+          "file": "assets/characters/expansion/walk_south_2.png",
+          "row": 0,
+          "column": 2,
+          "source_rect": [
+            553,
+            0,
+            233,
+            244
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_south_3",
+          "file": "assets/characters/expansion/walk_south_3.png",
+          "row": 0,
+          "column": 3,
+          "source_rect": [
+            786,
+            0,
+            238,
+            244
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_south_4",
+          "file": "assets/characters/expansion/walk_south_4.png",
+          "row": 0,
+          "column": 4,
+          "source_rect": [
+            1024,
+            0,
+            236,
+            244
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_south_5",
+          "file": "assets/characters/expansion/walk_south_5.png",
+          "row": 0,
+          "column": 5,
+          "source_rect": [
+            1260,
+            0,
+            276,
+            244
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_west_0",
+          "file": "assets/characters/expansion/walk_west_0.png",
+          "row": 1,
+          "column": 0,
+          "source_rect": [
+            0,
+            244,
+            312,
+            241
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_west_1",
+          "file": "assets/characters/expansion/walk_west_1.png",
+          "row": 1,
+          "column": 1,
+          "source_rect": [
+            312,
+            244,
+            241,
+            241
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_west_2",
+          "file": "assets/characters/expansion/walk_west_2.png",
+          "row": 1,
+          "column": 2,
+          "source_rect": [
+            553,
+            244,
+            233,
+            241
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_west_3",
+          "file": "assets/characters/expansion/walk_west_3.png",
+          "row": 1,
+          "column": 3,
+          "source_rect": [
+            786,
+            244,
+            238,
+            241
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_west_4",
+          "file": "assets/characters/expansion/walk_west_4.png",
+          "row": 1,
+          "column": 4,
+          "source_rect": [
+            1024,
+            244,
+            236,
+            241
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_west_5",
+          "file": "assets/characters/expansion/walk_west_5.png",
+          "row": 1,
+          "column": 5,
+          "source_rect": [
+            1260,
+            244,
+            276,
+            241
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_east_0",
+          "file": "assets/characters/expansion/walk_east_0.png",
+          "row": 2,
+          "column": 0,
+          "source_rect": [
+            0,
+            485,
+            312,
+            250
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_east_1",
+          "file": "assets/characters/expansion/walk_east_1.png",
+          "row": 2,
+          "column": 1,
+          "source_rect": [
+            312,
+            485,
+            241,
+            250
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_east_2",
+          "file": "assets/characters/expansion/walk_east_2.png",
+          "row": 2,
+          "column": 2,
+          "source_rect": [
+            553,
+            485,
+            233,
+            250
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_east_3",
+          "file": "assets/characters/expansion/walk_east_3.png",
+          "row": 2,
+          "column": 3,
+          "source_rect": [
+            786,
+            485,
+            238,
+            250
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_east_4",
+          "file": "assets/characters/expansion/walk_east_4.png",
+          "row": 2,
+          "column": 4,
+          "source_rect": [
+            1024,
+            485,
+            236,
+            250
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_east_5",
+          "file": "assets/characters/expansion/walk_east_5.png",
+          "row": 2,
+          "column": 5,
+          "source_rect": [
+            1260,
+            485,
+            276,
+            250
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_north_0",
+          "file": "assets/characters/expansion/walk_north_0.png",
+          "row": 3,
+          "column": 0,
+          "source_rect": [
+            0,
+            735,
+            312,
+            289
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_north_1",
+          "file": "assets/characters/expansion/walk_north_1.png",
+          "row": 3,
+          "column": 1,
+          "source_rect": [
+            312,
+            735,
+            241,
+            289
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_north_2",
+          "file": "assets/characters/expansion/walk_north_2.png",
+          "row": 3,
+          "column": 2,
+          "source_rect": [
+            553,
+            735,
+            233,
+            289
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_north_3",
+          "file": "assets/characters/expansion/walk_north_3.png",
+          "row": 3,
+          "column": 3,
+          "source_rect": [
+            786,
+            735,
+            238,
+            289
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_north_4",
+          "file": "assets/characters/expansion/walk_north_4.png",
+          "row": 3,
+          "column": 4,
+          "source_rect": [
+            1024,
+            735,
+            236,
+            289
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "walk_north_5",
+          "file": "assets/characters/expansion/walk_north_5.png",
+          "row": 3,
+          "column": 5,
+          "source_rect": [
+            1260,
+            735,
+            276,
+            289
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        }
+      ]
+    },
+    "actions": {
+      "source": "assets/characters/bloom_actions_expansion_atlas.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "sprites": [
+        {
+          "id": "action_water_0",
+          "file": "assets/characters/expansion/action_water_0.png",
+          "row": 0,
+          "column": 0,
+          "source_rect": [
+            0,
+            0,
+            315,
+            315
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_water_1",
+          "file": "assets/characters/expansion/action_water_1.png",
+          "row": 0,
+          "column": 1,
+          "source_rect": [
+            315,
+            0,
+            313,
+            315
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_water_2",
+          "file": "assets/characters/expansion/action_water_2.png",
+          "row": 0,
+          "column": 2,
+          "source_rect": [
+            628,
+            0,
+            313,
+            315
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_water_3",
+          "file": "assets/characters/expansion/action_water_3.png",
+          "row": 0,
+          "column": 3,
+          "source_rect": [
+            941,
+            0,
+            313,
+            315
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_hoe_0",
+          "file": "assets/characters/expansion/action_hoe_0.png",
+          "row": 1,
+          "column": 0,
+          "source_rect": [
+            0,
+            315,
+            315,
+            315
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_hoe_1",
+          "file": "assets/characters/expansion/action_hoe_1.png",
+          "row": 1,
+          "column": 1,
+          "source_rect": [
+            315,
+            315,
+            313,
+            315
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_hoe_2",
+          "file": "assets/characters/expansion/action_hoe_2.png",
+          "row": 1,
+          "column": 2,
+          "source_rect": [
+            628,
+            315,
+            313,
+            315
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_hoe_3",
+          "file": "assets/characters/expansion/action_hoe_3.png",
+          "row": 1,
+          "column": 3,
+          "source_rect": [
+            941,
+            315,
+            313,
+            315
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_harvest_0",
+          "file": "assets/characters/expansion/action_harvest_0.png",
+          "row": 2,
+          "column": 0,
+          "source_rect": [
+            0,
+            630,
+            315,
+            311
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_harvest_1",
+          "file": "assets/characters/expansion/action_harvest_1.png",
+          "row": 2,
+          "column": 1,
+          "source_rect": [
+            315,
+            630,
+            313,
+            311
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_harvest_2",
+          "file": "assets/characters/expansion/action_harvest_2.png",
+          "row": 2,
+          "column": 2,
+          "source_rect": [
+            628,
+            630,
+            313,
+            311
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_harvest_3",
+          "file": "assets/characters/expansion/action_harvest_3.png",
+          "row": 2,
+          "column": 3,
+          "source_rect": [
+            941,
+            630,
+            313,
+            311
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_idle_celebrate_0",
+          "file": "assets/characters/expansion/action_idle_celebrate_0.png",
+          "row": 3,
+          "column": 0,
+          "source_rect": [
+            0,
+            941,
+            315,
+            313
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_idle_celebrate_1",
+          "file": "assets/characters/expansion/action_idle_celebrate_1.png",
+          "row": 3,
+          "column": 1,
+          "source_rect": [
+            315,
+            941,
+            313,
+            313
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_idle_celebrate_2",
+          "file": "assets/characters/expansion/action_idle_celebrate_2.png",
+          "row": 3,
+          "column": 2,
+          "source_rect": [
+            628,
+            941,
+            313,
+            313
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        },
+        {
+          "id": "action_idle_celebrate_3",
+          "file": "assets/characters/expansion/action_idle_celebrate_3.png",
+          "row": 3,
+          "column": 3,
+          "source_rect": [
+            941,
+            941,
+            313,
+            313
+          ],
+          "width": 352,
+          "height": 352,
+          "origin": [
+            0.5,
+            0.806818
+          ]
+        }
+      ]
+    }
+  },
+  "animations": {
+    "walk_south": {
+      "frames": [
+        "assets/characters/expansion/walk_south_0.png",
+        "assets/characters/expansion/walk_south_1.png",
+        "assets/characters/expansion/walk_south_2.png",
+        "assets/characters/expansion/walk_south_3.png",
+        "assets/characters/expansion/walk_south_4.png",
+        "assets/characters/expansion/walk_south_5.png"
+      ],
+      "fps": 9,
+      "repeat": -1,
+      "origin": [
+        0.5,
+        0.806818
+      ]
+    },
+    "walk_west": {
+      "frames": [
+        "assets/characters/expansion/walk_west_0.png",
+        "assets/characters/expansion/walk_west_1.png",
+        "assets/characters/expansion/walk_west_2.png",
+        "assets/characters/expansion/walk_west_3.png",
+        "assets/characters/expansion/walk_west_4.png",
+        "assets/characters/expansion/walk_west_5.png"
+      ],
+      "fps": 9,
+      "repeat": -1,
+      "origin": [
+        0.5,
+        0.806818
+      ]
+    },
+    "walk_east": {
+      "frames": [
+        "assets/characters/expansion/walk_east_0.png",
+        "assets/characters/expansion/walk_east_1.png",
+        "assets/characters/expansion/walk_east_2.png",
+        "assets/characters/expansion/walk_east_3.png",
+        "assets/characters/expansion/walk_east_4.png",
+        "assets/characters/expansion/walk_east_5.png"
+      ],
+      "fps": 9,
+      "repeat": -1,
+      "origin": [
+        0.5,
+        0.806818
+      ]
+    },
+    "walk_north": {
+      "frames": [
+        "assets/characters/expansion/walk_north_0.png",
+        "assets/characters/expansion/walk_north_1.png",
+        "assets/characters/expansion/walk_north_2.png",
+        "assets/characters/expansion/walk_north_3.png",
+        "assets/characters/expansion/walk_north_4.png",
+        "assets/characters/expansion/walk_north_5.png"
+      ],
+      "fps": 9,
+      "repeat": -1,
+      "origin": [
+        0.5,
+        0.806818
+      ]
+    },
+    "action_water": {
+      "frames": [
+        "assets/characters/expansion/action_water_0.png",
+        "assets/characters/expansion/action_water_1.png",
+        "assets/characters/expansion/action_water_2.png",
+        "assets/characters/expansion/action_water_3.png"
+      ],
+      "fps": 7,
+      "repeat": 0,
+      "effect_frame": 2,
+      "origin": [
+        0.5,
+        0.806818
+      ]
+    },
+    "action_hoe": {
+      "frames": [
+        "assets/characters/expansion/action_hoe_0.png",
+        "assets/characters/expansion/action_hoe_1.png",
+        "assets/characters/expansion/action_hoe_2.png",
+        "assets/characters/expansion/action_hoe_3.png"
+      ],
+      "fps": 7,
+      "repeat": 0,
+      "effect_frame": 2,
+      "origin": [
+        0.5,
+        0.806818
+      ]
+    },
+    "action_harvest": {
+      "frames": [
+        "assets/characters/expansion/action_harvest_0.png",
+        "assets/characters/expansion/action_harvest_1.png",
+        "assets/characters/expansion/action_harvest_2.png",
+        "assets/characters/expansion/action_harvest_3.png"
+      ],
+      "fps": 7,
+      "repeat": 0,
+      "effect_frame": 2,
+      "origin": [
+        0.5,
+        0.806818
+      ]
+    },
+    "idle_blink": {
+      "frames": [
+        "assets/characters/expansion/action_idle_celebrate_0.png",
+        "assets/characters/expansion/action_idle_celebrate_1.png",
+        "assets/characters/expansion/action_idle_celebrate_3.png"
+      ],
+      "fps": 5,
+      "repeat": 0,
+      "note": "Rare blink, not played every idle tick. Idle can keep last facing frame."
+    },
+    "celebrate": {
+      "frames": [
+        "assets/characters/expansion/action_idle_celebrate_0.png",
+        "assets/characters/expansion/action_idle_celebrate_2.png",
+        "assets/characters/expansion/action_idle_celebrate_3.png"
+      ],
+      "fps": 5,
+      "repeat": 0
+    }
+  }
+}

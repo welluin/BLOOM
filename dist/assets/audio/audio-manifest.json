@@ -1,0 +1,83 @@
+{
+  "origin": "Original procedural synthesis for BLOOM; no external samples/music. Mono PCM WAV, 24000 Hz. Background tracks intended to loop. Play only after user gesture, apply volume settings.",
+  "files": [
+    {
+      "file": "ui_click.wav",
+      "duration": 0.12,
+      "peak": 0.24,
+      "rms": 0.0773
+    },
+    {
+      "file": "step.wav",
+      "duration": 0.188,
+      "peak": 0.108,
+      "rms": 0.0223
+    },
+    {
+      "file": "water.wav",
+      "duration": 0.68,
+      "peak": 0.31,
+      "rms": 0.0381
+    },
+    {
+      "file": "plant.wav",
+      "duration": 0.34,
+      "peak": 0.24,
+      "rms": 0.0689
+    },
+    {
+      "file": "harvest.wav",
+      "duration": 0.65,
+      "peak": 0.33,
+      "rms": 0.0924
+    },
+    {
+      "file": "gather.wav",
+      "duration": 0.32,
+      "peak": 0.31,
+      "rms": 0.0913
+    },
+    {
+      "file": "craft.wav",
+      "duration": 0.75,
+      "peak": 0.4,
+      "rms": 0.1317
+    },
+    {
+      "file": "purchase.wav",
+      "duration": 0.39,
+      "peak": 0.32,
+      "rms": 0.0933
+    },
+    {
+      "file": "reward.wav",
+      "duration": 1.22,
+      "peak": 0.39,
+      "rms": 0.0953
+    },
+    {
+      "file": "fail.wav",
+      "duration": 0.85,
+      "peak": 0.27,
+      "rms": 0.0911
+    },
+    {
+      "file": "garden_loop.wav",
+      "duration": 24.615,
+      "peak": 0.3,
+      "rms": 0.0653
+    },
+    {
+      "file": "meadow_loop.wav",
+      "duration": 21.818,
+      "peak": 0.3,
+      "rms": 0.0671
+    },
+    {
+      "file": "grove_loop.wav",
+      "duration": 29.091,
+      "peak": 0.3,
+      "rms": 0.0595
+    }
+  ]
+}

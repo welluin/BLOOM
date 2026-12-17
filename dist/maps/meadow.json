@@ -1,0 +1,1296 @@
+{
+  "id": "meadow",
+  "title": "Цветущий луг",
+  "requiredLevel": 3,
+  "grid": {
+    "cols": 22,
+    "rows": 20,
+    "tileWidth": 64,
+    "tileHeight": 32,
+    "coordinateConvention": "c=column,r=row (0-indexed); x=(c-r)*32,y=(c+r)*16 before camera offset"
+  },
+  "legend": {
+    ".": {
+      "asset": "plain_grass_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/plain_grass_tile.png"
+    },
+    "*": {
+      "asset": "flowered_grass_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/flowered_grass_tile.png"
+    },
+    "p": {
+      "asset": "pathway_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/pathway_tile.png"
+    },
+    "r": {
+      "asset": "stone_path_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/stone_path_tile.png"
+    },
+    "b": {
+      "asset": "bare_soil_tile",
+      "walkable": true,
+      "plot": true,
+      "assetPath": "assets/environment/sprites/bare_soil_tile.png"
+    },
+    "w": {
+      "asset": "plain_water_tile",
+      "walkable": false,
+      "assetPath": "assets/environment/sprites/plain_water_tile.png"
+    },
+    "~": {
+      "asset": "lily_water_tile",
+      "walkable": false,
+      "assetPath": "assets/environment/sprites/lily_water_tile.png"
+    },
+    "=": {
+      "asset": "plain_water_tile",
+      "walkable": true,
+      "bridge": true,
+      "assetPath": "assets/environment/sprites/plain_water_tile.png"
+    }
+  },
+  "spawn": {
+    "c": 3,
+    "r": 15
+  },
+  "theme": {
+    "ground": "meadow",
+    "tint": "#fff7ce",
+    "light": "sunny",
+    "ambient": "breeze"
+  },
+  "description": "Открытая солнечная территория с родником, теплицей, расширенным хозяйством и возобновляемыми ресурсами. Новые виды доступны по уровню; проход в рощу с 8.",
+  "terrain": [
+    "......................",
+    "......................",
+    "**********************",
+    "..wwww..........ppp...",
+    "..w~ww..........p.....",
+    "..ww~w..........p.....",
+    "..wwww.pppppppppp.....",
+    ".......p...pppppppppp.",
+    "****.*pp**.p*b*b*b*b**",
+    "......p....pppppppppp.",
+    "......p....p.b.b.b.b..",
+    "......ppppppppppppppp.",
+    "......p....p.b.b.b.b..",
+    "******p...*pppppppppp*",
+    "......p....p.......p..",
+    "...pppp....ppppppppp..",
+    "......................",
+    "......................",
+    "......................",
+    "**********************"
+  ],
+  "objects": [
+    {
+      "id": "return_garden",
+      "asset": "stone_arch",
+      "cell": {
+        "c": 2,
+        "r": 16
+      },
+      "kind": "portal",
+      "collisionCells": [
+        {
+          "c": 2,
+          "r": 16
+        }
+      ],
+      "displaySize": [
+        130,
+        126
+      ],
+      "action": "travel",
+      "approach": {
+        "c": 3,
+        "r": 16
+      },
+      "assetPath": "assets/environment/sprites/stone_arch.png"
+    },
+    {
+      "id": "gate_grove",
+      "asset": "stone_arch",
+      "cell": {
+        "c": 18,
+        "r": 3
+      },
+      "kind": "portal",
+      "collisionCells": [
+        {
+          "c": 18,
+          "r": 3
+        }
+      ],
+      "displaySize": [
+        130,
+        126
+      ],
+      "action": "travel",
+      "approach": {
+        "c": 19,
+        "r": 3
+      },
+      "assetPath": "assets/environment/sprites/stone_arch.png"
+    },
+    {
+      "id": "meadow_shop",
+      "asset": "greenhouse",
+      "cell": {
+        "c": 9,
+        "r": 5
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 8,
+          "r": 4
+        },
+        {
+          "c": 9,
+          "r": 4
+        },
+        {
+          "c": 8,
+          "r": 5
+        },
+        {
+          "c": 9,
+          "r": 5
+        }
+      ],
+      "displaySize": [
+        176,
+        158
+      ],
+      "action": "open_shop",
+      "approach": {
+        "c": 10,
+        "r": 5
+      },
+      "assetPath": "assets/environment/expansion/greenhouse.png"
+    },
+    {
+      "id": "meadow_well",
+      "asset": "wishing_well",
+      "cell": {
+        "c": 7,
+        "r": 7
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 7,
+          "r": 7
+        }
+      ],
+      "displaySize": [
+        104,
+        94
+      ],
+      "action": "refill_or_rest",
+      "approach": {
+        "c": 8,
+        "r": 7
+      },
+      "assetPath": "assets/environment/expansion/wishing_well.png"
+    },
+    {
+      "id": "meadow_bench",
+      "asset": "picnic_table",
+      "cell": {
+        "c": 7,
+        "r": 12
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 7,
+          "r": 12
+        }
+      ],
+      "displaySize": [
+        112,
+        91
+      ],
+      "action": "rest",
+      "approach": {
+        "c": 8,
+        "r": 12
+      },
+      "assetPath": "assets/environment/expansion/picnic_table.png"
+    },
+    {
+      "id": "meadow_mailbox",
+      "asset": "mailbox",
+      "cell": {
+        "c": 10,
+        "r": 10
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 10,
+          "r": 10
+        }
+      ],
+      "displaySize": [
+        60,
+        84
+      ],
+      "action": "timed_order",
+      "approach": {
+        "c": 11,
+        "r": 10
+      },
+      "assetPath": "assets/environment/expansion/mailbox.png"
+    },
+    {
+      "id": "meadow_craft",
+      "asset": "wheelbarrow",
+      "cell": {
+        "c": 11,
+        "r": 13
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 11,
+          "r": 13
+        }
+      ],
+      "displaySize": [
+        92,
+        74
+      ],
+      "action": "open_crafting",
+      "approach": {
+        "c": 12,
+        "r": 13
+      },
+      "assetPath": "assets/environment/expansion/wheelbarrow.png"
+    },
+    {
+      "id": "meadow_tree1",
+      "asset": "apple_tree",
+      "cell": {
+        "c": 2,
+        "r": 10
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 2,
+          "r": 10
+        }
+      ],
+      "displaySize": [
+        155,
+        150
+      ],
+      "assetPath": "assets/environment/expansion/apple_tree.png"
+    },
+    {
+      "id": "meadow_tree2",
+      "asset": "apple_tree",
+      "cell": {
+        "c": 4,
+        "r": 8
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 4,
+          "r": 8
+        }
+      ],
+      "displaySize": [
+        152,
+        145
+      ],
+      "assetPath": "assets/environment/expansion/apple_tree.png"
+    },
+    {
+      "id": "meadow_tree3",
+      "asset": "willow_tree",
+      "cell": {
+        "c": 1,
+        "r": 5
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 1,
+          "r": 5
+        }
+      ],
+      "displaySize": [
+        170,
+        158
+      ],
+      "assetPath": "assets/environment/expansion/willow_tree.png"
+    },
+    {
+      "id": "meadow_tree4",
+      "asset": "green_tree",
+      "cell": {
+        "c": 20,
+        "r": 4
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 20,
+          "r": 4
+        }
+      ],
+      "displaySize": [
+        165,
+        155
+      ],
+      "assetPath": "assets/environment/sprites/green_tree.png"
+    },
+    {
+      "id": "meadow_fountain",
+      "asset": "fountain",
+      "cell": {
+        "c": 14,
+        "r": 4
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 14,
+          "r": 4
+        }
+      ],
+      "displaySize": [
+        122,
+        110
+      ],
+      "assetPath": "assets/environment/expansion/fountain.png"
+    },
+    {
+      "id": "meadow_flowers1",
+      "asset": "wildflowers",
+      "cell": {
+        "c": 9,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [],
+      "displaySize": [
+        82,
+        60
+      ],
+      "assetPath": "assets/environment/sprites/wildflowers.png"
+    },
+    {
+      "id": "meadow_flowers2",
+      "asset": "orange_flowers",
+      "cell": {
+        "c": 11,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [],
+      "displaySize": [
+        84,
+        62
+      ],
+      "assetPath": "assets/environment/expansion/orange_flowers.png"
+    },
+    {
+      "id": "meadow_flowers3",
+      "asset": "wildflowers",
+      "cell": {
+        "c": 20,
+        "r": 18
+      },
+      "kind": "decor",
+      "collisionCells": [],
+      "displaySize": [
+        80,
+        54
+      ],
+      "assetPath": "assets/environment/sprites/wildflowers.png"
+    },
+    {
+      "id": "meadow_hedge",
+      "asset": "round_hedge",
+      "cell": {
+        "c": 20,
+        "r": 13
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 20,
+          "r": 13
+        }
+      ],
+      "displaySize": [
+        96,
+        80
+      ],
+      "assetPath": "assets/environment/expansion/round_hedge.png"
+    },
+    {
+      "id": "meadow_bird",
+      "asset": "birdhouse",
+      "cell": {
+        "c": 5,
+        "r": 10
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 5,
+          "r": 10
+        }
+      ],
+      "displaySize": [
+        62,
+        90
+      ],
+      "assetPath": "assets/environment/expansion/birdhouse.png"
+    },
+    {
+      "id": "meadow_decorbox",
+      "asset": "terracotta_planter",
+      "cell": {
+        "c": 10,
+        "r": 8
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 10,
+          "r": 8
+        }
+      ],
+      "displaySize": [
+        87,
+        66
+      ],
+      "assetPath": "assets/environment/expansion/terracotta_planter.png"
+    },
+    {
+      "id": "meadow_trellis",
+      "asset": "rose_trellis",
+      "cell": {
+        "c": 15,
+        "r": 4
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 15,
+          "r": 4
+        }
+      ],
+      "displaySize": [
+        112,
+        112
+      ],
+      "assetPath": "assets/environment/expansion/rose_trellis.png"
+    },
+    {
+      "id": "meadow_lantern",
+      "asset": "lantern_post",
+      "cell": {
+        "c": 17,
+        "r": 4
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 17,
+          "r": 4
+        }
+      ],
+      "displaySize": [
+        68,
+        95
+      ],
+      "assetPath": "assets/environment/sprites/lantern_post.png"
+    },
+    {
+      "id": "meadow_sign",
+      "asset": "signpost",
+      "cell": {
+        "c": 17,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [],
+      "displaySize": [
+        60,
+        78
+      ],
+      "assetPath": "assets/environment/sprites/signpost.png"
+    },
+    {
+      "id": "meadow_pink",
+      "asset": "pink_bush",
+      "cell": {
+        "c": 3,
+        "r": 18
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 3,
+          "r": 18
+        }
+      ],
+      "displaySize": [
+        92,
+        75
+      ],
+      "assetPath": "assets/environment/sprites/pink_bush.png"
+    },
+    {
+      "id": "meadow_decor_bench",
+      "asset": "garden_bench",
+      "cell": {
+        "c": 7,
+        "r": 18
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 7,
+          "r": 18
+        }
+      ],
+      "displaySize": [
+        95,
+        65
+      ],
+      "assetPath": "assets/environment/sprites/garden_bench.png"
+    },
+    {
+      "id": "meadow_wood1",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 4,
+        "r": 11
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 55,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 5,
+        "r": 11
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "meadow_wood2",
+      "asset": "tree_stump",
+      "cell": {
+        "c": 6,
+        "r": 5
+      },
+      "kind": "resource",
+      "collisionCells": [
+        {
+          "c": 6,
+          "r": 5
+        }
+      ],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 55,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 7,
+        "r": 5
+      },
+      "assetPath": "assets/environment/expansion/tree_stump.png"
+    },
+    {
+      "id": "meadow_wood3",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 4,
+        "r": 17
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 55,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 5,
+        "r": 17
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "meadow_stone1",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 8,
+        "r": 17
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 65,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 9,
+        "r": 17
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "meadow_stone2",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 13,
+        "r": 17
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 65,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 14,
+        "r": 17
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "meadow_weed1",
+      "asset": "weeds",
+      "cell": {
+        "c": 10,
+        "r": 16
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": null,
+        "toolId": "pruning_shears",
+        "quantity": 0,
+        "respawnSeconds": 90,
+        "restorationFirstClear": false,
+        "xp": 3
+      },
+      "approach": {
+        "c": 11,
+        "r": 16
+      },
+      "assetPath": "assets/environment/sprites/weeds.png"
+    },
+    {
+      "id": "meadow_weed2",
+      "asset": "weeds",
+      "cell": {
+        "c": 17,
+        "r": 17
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": null,
+        "toolId": "pruning_shears",
+        "quantity": 0,
+        "respawnSeconds": 90,
+        "restorationFirstClear": false,
+        "xp": 3
+      },
+      "approach": {
+        "c": 18,
+        "r": 17
+      },
+      "assetPath": "assets/environment/sprites/weeds.png"
+    },
+    {
+      "id": "meadow_forage_wood_1",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 3,
+        "r": 9
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 55,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 4,
+        "r": 9
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "meadow_forage_wood_2",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 3,
+        "r": 12
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 58,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 4,
+        "r": 12
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "meadow_forage_wood_3",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 18,
+        "r": 5
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 61,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 19,
+        "r": 5
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "meadow_forage_stone_1",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 6,
+        "r": 7
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 65,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 5,
+        "r": 7
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "meadow_forage_stone_2",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 14,
+        "r": 18
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 68,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 15,
+        "r": 18
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "meadow_forage_stone_3",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 18,
+        "r": 14
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 71,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 19,
+        "r": 14
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    }
+  ],
+  "plots": [
+    {
+      "id": "meadow_plot_01",
+      "cell": {
+        "c": 13,
+        "r": 8
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 14,
+        "r": 8
+      }
+    },
+    {
+      "id": "meadow_plot_02",
+      "cell": {
+        "c": 15,
+        "r": 8
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 16,
+        "r": 8
+      }
+    },
+    {
+      "id": "meadow_plot_03",
+      "cell": {
+        "c": 17,
+        "r": 8
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 18,
+        "r": 8
+      }
+    },
+    {
+      "id": "meadow_plot_04",
+      "cell": {
+        "c": 19,
+        "r": 8
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 20,
+        "r": 8
+      }
+    },
+    {
+      "id": "meadow_plot_05",
+      "cell": {
+        "c": 13,
+        "r": 10
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 14,
+        "r": 10
+      }
+    },
+    {
+      "id": "meadow_plot_06",
+      "cell": {
+        "c": 15,
+        "r": 10
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 16,
+        "r": 10
+      }
+    },
+    {
+      "id": "meadow_plot_07",
+      "cell": {
+        "c": 17,
+        "r": 10
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 18,
+        "r": 10
+      }
+    },
+    {
+      "id": "meadow_plot_08",
+      "cell": {
+        "c": 19,
+        "r": 10
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 20,
+        "r": 10
+      }
+    },
+    {
+      "id": "meadow_plot_09",
+      "cell": {
+        "c": 13,
+        "r": 12
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 14,
+        "r": 12
+      }
+    },
+    {
+      "id": "meadow_plot_10",
+      "cell": {
+        "c": 15,
+        "r": 12
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 16,
+        "r": 12
+      }
+    },
+    {
+      "id": "meadow_plot_11",
+      "cell": {
+        "c": 17,
+        "r": 12
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 18,
+        "r": 12
+      }
+    },
+    {
+      "id": "meadow_plot_12",
+      "cell": {
+        "c": 19,
+        "r": 12
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 20,
+        "r": 12
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": "return_garden",
+      "objectId": "return_garden",
+      "cell": {
+        "c": 2,
+        "r": 16
+      },
+      "targetLocation": "garden",
+      "requiresLevel": 1,
+      "targetSpawn": {
+        "c": 13,
+        "r": 4
+      },
+      "action": "travel",
+      "approach": {
+        "c": 3,
+        "r": 16
+      }
+    },
+    {
+      "id": "gate_grove",
+      "objectId": "gate_grove",
+      "cell": {
+        "c": 18,
+        "r": 3
+      },
+      "targetLocation": "grove",
+      "requiresLevel": 8,
+      "targetSpawn": {
+        "c": 3,
+        "r": 15
+      },
+      "action": "travel",
+      "approach": {
+        "c": 19,
+        "r": 3
+      }
+    }
+  ],
+  "decorZones": [
+    {
+      "c": 7,
+      "r": 13
+    },
+    {
+      "c": 8,
+      "r": 13
+    },
+    {
+      "c": 9,
+      "r": 13
+    },
+    {
+      "c": 12,
+      "r": 16
+    },
+    {
+      "c": 13,
+      "r": 16
+    },
+    {
+      "c": 14,
+      "r": 16
+    },
+    {
+      "c": 15,
+      "r": 16
+    },
+    {
+      "c": 17,
+      "r": 16
+    },
+    {
+      "c": 18,
+      "r": 16
+    }
+  ],
+  "visualLayout": {
+    "pond": {
+      "waterCellsUseTerrain": true,
+      "outline": [
+        {
+          "c": 2.2,
+          "r": 2.55
+        },
+        {
+          "c": 4.7,
+          "r": 2.52
+        },
+        {
+          "c": 5.48,
+          "r": 3.3
+        },
+        {
+          "c": 5.5,
+          "r": 5.45
+        },
+        {
+          "c": 4.8,
+          "r": 6.48
+        },
+        {
+          "c": 2.35,
+          "r": 6.48
+        },
+        {
+          "c": 1.55,
+          "r": 5.4
+        },
+        {
+          "c": 1.62,
+          "r": 3.7
+        }
+      ],
+      "style": "Rounded natural spring; same renderer as garden; no bridge."
+    }
+  },
+  "schemaVersion": 1,
+  "plotAppearance": {
+    "unpreparedAsset": "plain_grass_tile",
+    "preparedAsset": "bare_soil_tile",
+    "wateredAsset": "watered_soil_tile",
+    "allInitiallyEmpty": true
+  },
+  "dynamicPlacement": {
+    "mode": "freeCell",
+    "rules": "src/game/placement.ts",
+    "suggestedSpots": "decorZones",
+    "forbidOccupiedCells": true
+  }
+}

@@ -1,0 +1,1169 @@
+{
+  "id": "grove",
+  "title": "Зачарованная роща",
+  "requiredLevel": 8,
+  "grid": {
+    "cols": 22,
+    "rows": 20,
+    "tileWidth": 64,
+    "tileHeight": 32,
+    "coordinateConvention": "c=column,r=row (0-indexed); x=(c-r)*32,y=(c+r)*16 before camera offset"
+  },
+  "legend": {
+    ".": {
+      "asset": "plain_grass_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/plain_grass_tile.png"
+    },
+    "*": {
+      "asset": "flowered_grass_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/flowered_grass_tile.png"
+    },
+    "p": {
+      "asset": "pathway_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/pathway_tile.png"
+    },
+    "r": {
+      "asset": "stone_path_tile",
+      "walkable": true,
+      "assetPath": "assets/environment/sprites/stone_path_tile.png"
+    },
+    "b": {
+      "asset": "bare_soil_tile",
+      "walkable": true,
+      "plot": true,
+      "assetPath": "assets/environment/sprites/bare_soil_tile.png"
+    },
+    "w": {
+      "asset": "plain_water_tile",
+      "walkable": false,
+      "assetPath": "assets/environment/sprites/plain_water_tile.png"
+    },
+    "~": {
+      "asset": "lily_water_tile",
+      "walkable": false,
+      "assetPath": "assets/environment/sprites/lily_water_tile.png"
+    },
+    "=": {
+      "asset": "plain_water_tile",
+      "walkable": true,
+      "bridge": true,
+      "assetPath": "assets/environment/sprites/plain_water_tile.png"
+    }
+  },
+  "spawn": {
+    "c": 3,
+    "r": 15
+  },
+  "theme": {
+    "ground": "enchanted",
+    "tint": "#d7c7ff",
+    "light": "dusky",
+    "ambient": "forest",
+    "particles": "fireflies"
+  },
+  "description": "Тихая роща с редкими семенами, светящимися грибами, каменным алтарём-фонтаном и последней цветочной композицией.",
+  "terrain": [
+    "......................",
+    "......................",
+    "............wwwww.....",
+    "............w~www.....",
+    "*****.******wwww~*****",
+    "...........pppppppp...",
+    "...........p..........",
+    ".........ppp.rrrrrrr..",
+    ".........p....b.b.bp..",
+    ".........p...rrrrrrr..",
+    "****.****p****b*b*bp.*",
+    "......ppppppprrrrrrr..",
+    "......p.....p......p..",
+    "......p.....p......p..",
+    "......p.....pppppppp..",
+    "...pppp...............",
+    "**.******.***.***.**.*",
+    "......................",
+    "......................",
+    "......................"
+  ],
+  "objects": [
+    {
+      "id": "return_meadow",
+      "asset": "stone_arch",
+      "cell": {
+        "c": 2,
+        "r": 16
+      },
+      "kind": "portal",
+      "collisionCells": [
+        {
+          "c": 2,
+          "r": 16
+        }
+      ],
+      "displaySize": [
+        130,
+        126
+      ],
+      "action": "travel",
+      "approach": {
+        "c": 3,
+        "r": 16
+      },
+      "assetPath": "assets/environment/sprites/stone_arch.png"
+    },
+    {
+      "id": "grove_shop",
+      "asset": "greenhouse",
+      "cell": {
+        "c": 7,
+        "r": 7
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 6,
+          "r": 6
+        },
+        {
+          "c": 7,
+          "r": 6
+        },
+        {
+          "c": 6,
+          "r": 7
+        },
+        {
+          "c": 7,
+          "r": 7
+        }
+      ],
+      "displaySize": [
+        160,
+        150
+      ],
+      "action": "open_shop",
+      "approach": {
+        "c": 8,
+        "r": 7
+      },
+      "assetPath": "assets/environment/expansion/greenhouse.png"
+    },
+    {
+      "id": "grove_rest",
+      "asset": "garden_bench",
+      "cell": {
+        "c": 5,
+        "r": 12
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 5,
+          "r": 12
+        }
+      ],
+      "displaySize": [
+        95,
+        70
+      ],
+      "action": "rest",
+      "approach": {
+        "c": 6,
+        "r": 12
+      },
+      "assetPath": "assets/environment/sprites/garden_bench.png"
+    },
+    {
+      "id": "grove_mailbox",
+      "asset": "mailbox",
+      "cell": {
+        "c": 10,
+        "r": 12
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 10,
+          "r": 12
+        }
+      ],
+      "displaySize": [
+        58,
+        84
+      ],
+      "action": "timed_order",
+      "approach": {
+        "c": 11,
+        "r": 12
+      },
+      "assetPath": "assets/environment/expansion/mailbox.png"
+    },
+    {
+      "id": "grove_craft",
+      "asset": "terracotta_planter",
+      "cell": {
+        "c": 10,
+        "r": 9
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 10,
+          "r": 9
+        }
+      ],
+      "displaySize": [
+        100,
+        78
+      ],
+      "action": "open_crafting",
+      "approach": {
+        "c": 11,
+        "r": 9
+      },
+      "assetPath": "assets/environment/expansion/terracotta_planter.png"
+    },
+    {
+      "id": "final_fountain",
+      "asset": "fountain",
+      "cell": {
+        "c": 18,
+        "r": 5
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 18,
+          "r": 5
+        }
+      ],
+      "displaySize": [
+        135,
+        118
+      ],
+      "action": "check_final_restoration",
+      "approach": {
+        "c": 19,
+        "r": 5
+      },
+      "assetPath": "assets/environment/expansion/fountain.png"
+    },
+    {
+      "id": "grove_sign",
+      "asset": "signpost",
+      "cell": {
+        "c": 12,
+        "r": 6
+      },
+      "kind": "interactable",
+      "collisionCells": [
+        {
+          "c": 12,
+          "r": 6
+        }
+      ],
+      "displaySize": [
+        58,
+        79
+      ],
+      "action": "show_rare_flower_hint",
+      "approach": {
+        "c": 13,
+        "r": 6
+      },
+      "assetPath": "assets/environment/sprites/signpost.png"
+    },
+    {
+      "id": "grove_willow1",
+      "asset": "willow_tree",
+      "cell": {
+        "c": 2,
+        "r": 5
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 2,
+          "r": 5
+        }
+      ],
+      "displaySize": [
+        164,
+        158
+      ],
+      "assetPath": "assets/environment/expansion/willow_tree.png"
+    },
+    {
+      "id": "grove_green1",
+      "asset": "green_tree",
+      "cell": {
+        "c": 4,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 4,
+          "r": 3
+        }
+      ],
+      "displaySize": [
+        165,
+        150
+      ],
+      "assetPath": "assets/environment/sprites/green_tree.png"
+    },
+    {
+      "id": "grove_sakura1",
+      "asset": "sakura_tree",
+      "cell": {
+        "c": 8,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 8,
+          "r": 3
+        }
+      ],
+      "displaySize": [
+        170,
+        150
+      ],
+      "assetPath": "assets/environment/sprites/sakura_tree.png"
+    },
+    {
+      "id": "grove_willow2",
+      "asset": "willow_tree",
+      "cell": {
+        "c": 20,
+        "r": 5
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 20,
+          "r": 5
+        }
+      ],
+      "displaySize": [
+        170,
+        158
+      ],
+      "assetPath": "assets/environment/expansion/willow_tree.png"
+    },
+    {
+      "id": "grove_green2",
+      "asset": "green_tree",
+      "cell": {
+        "c": 20,
+        "r": 16
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 20,
+          "r": 16
+        }
+      ],
+      "displaySize": [
+        165,
+        150
+      ],
+      "assetPath": "assets/environment/sprites/green_tree.png"
+    },
+    {
+      "id": "grove_sakura2",
+      "asset": "sakura_tree",
+      "cell": {
+        "c": 3,
+        "r": 18
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 3,
+          "r": 18
+        }
+      ],
+      "displaySize": [
+        160,
+        148
+      ],
+      "assetPath": "assets/environment/sprites/sakura_tree.png"
+    },
+    {
+      "id": "grove_shrooms1",
+      "asset": "glowing_mushrooms",
+      "cell": {
+        "c": 3,
+        "r": 7
+      },
+      "kind": "decor",
+      "collisionCells": [],
+      "displaySize": [
+        86,
+        78
+      ],
+      "assetPath": "assets/environment/sprites/glowing_mushrooms.png"
+    },
+    {
+      "id": "grove_shrooms2",
+      "asset": "glowing_mushrooms",
+      "cell": {
+        "c": 11,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [],
+      "displaySize": [
+        86,
+        78
+      ],
+      "assetPath": "assets/environment/sprites/glowing_mushrooms.png"
+    },
+    {
+      "id": "grove_shrooms3",
+      "asset": "glowing_mushrooms",
+      "cell": {
+        "c": 19,
+        "r": 12
+      },
+      "kind": "decor",
+      "collisionCells": [],
+      "displaySize": [
+        88,
+        78
+      ],
+      "assetPath": "assets/environment/sprites/glowing_mushrooms.png"
+    },
+    {
+      "id": "grove_mushrooms",
+      "asset": "red_mushrooms",
+      "cell": {
+        "c": 5,
+        "r": 4
+      },
+      "kind": "decor",
+      "collisionCells": [],
+      "displaySize": [
+        83,
+        75
+      ],
+      "assetPath": "assets/environment/expansion/red_mushrooms.png"
+    },
+    {
+      "id": "grove_lantern1",
+      "asset": "lantern_post",
+      "cell": {
+        "c": 8,
+        "r": 6
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 8,
+          "r": 6
+        }
+      ],
+      "displaySize": [
+        66,
+        95
+      ],
+      "assetPath": "assets/environment/sprites/lantern_post.png"
+    },
+    {
+      "id": "grove_lantern2",
+      "asset": "lantern_post",
+      "cell": {
+        "c": 16,
+        "r": 6
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 16,
+          "r": 6
+        }
+      ],
+      "displaySize": [
+        66,
+        95
+      ],
+      "assetPath": "assets/environment/sprites/lantern_post.png"
+    },
+    {
+      "id": "grove_sundial",
+      "asset": "sundial",
+      "cell": {
+        "c": 17,
+        "r": 6
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 17,
+          "r": 6
+        }
+      ],
+      "displaySize": [
+        98,
+        90
+      ],
+      "assetPath": "assets/environment/expansion/sundial.png"
+    },
+    {
+      "id": "grove_trellis",
+      "asset": "rose_trellis",
+      "cell": {
+        "c": 19,
+        "r": 3
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 19,
+          "r": 3
+        }
+      ],
+      "displaySize": [
+        110,
+        110
+      ],
+      "assetPath": "assets/environment/expansion/rose_trellis.png"
+    },
+    {
+      "id": "grove_bush1",
+      "asset": "pink_bush",
+      "cell": {
+        "c": 4,
+        "r": 10
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 4,
+          "r": 10
+        }
+      ],
+      "displaySize": [
+        92,
+        76
+      ],
+      "assetPath": "assets/environment/sprites/pink_bush.png"
+    },
+    {
+      "id": "grove_bush2",
+      "asset": "flowering_bush",
+      "cell": {
+        "c": 17,
+        "r": 16
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 17,
+          "r": 16
+        }
+      ],
+      "displaySize": [
+        90,
+        68
+      ],
+      "assetPath": "assets/environment/sprites/flowering_bush.png"
+    },
+    {
+      "id": "grove_hedge",
+      "asset": "round_hedge",
+      "cell": {
+        "c": 20,
+        "r": 10
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 20,
+          "r": 10
+        }
+      ],
+      "displaySize": [
+        100,
+        88
+      ],
+      "assetPath": "assets/environment/expansion/round_hedge.png"
+    },
+    {
+      "id": "grove_rocks",
+      "asset": "rock_cluster",
+      "cell": {
+        "c": 12,
+        "r": 1
+      },
+      "kind": "decor",
+      "collisionCells": [
+        {
+          "c": 12,
+          "r": 1
+        }
+      ],
+      "displaySize": [
+        86,
+        70
+      ],
+      "assetPath": "assets/environment/sprites/rock_cluster.png"
+    },
+    {
+      "id": "grove_flowers",
+      "asset": "wildflowers",
+      "cell": {
+        "c": 8,
+        "r": 14
+      },
+      "kind": "decor",
+      "collisionCells": [],
+      "displaySize": [
+        80,
+        60
+      ],
+      "assetPath": "assets/environment/sprites/wildflowers.png"
+    },
+    {
+      "id": "grove_wood1",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 4,
+        "r": 8
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 55,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 5,
+        "r": 8
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "grove_wood2",
+      "asset": "tree_stump",
+      "cell": {
+        "c": 5,
+        "r": 9
+      },
+      "kind": "resource",
+      "collisionCells": [
+        {
+          "c": 5,
+          "r": 9
+        }
+      ],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 55,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 6,
+        "r": 9
+      },
+      "assetPath": "assets/environment/expansion/tree_stump.png"
+    },
+    {
+      "id": "grove_stone1",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 7,
+        "r": 17
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 65,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 8,
+        "r": 17
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "grove_stone2",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 13,
+        "r": 16
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 65,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 14,
+        "r": 16
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "grove_weed",
+      "asset": "weeds",
+      "cell": {
+        "c": 9,
+        "r": 16
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": null,
+        "toolId": "pruning_shears",
+        "quantity": 0,
+        "respawnSeconds": 90,
+        "restorationFirstClear": false,
+        "xp": 3
+      },
+      "approach": {
+        "c": 10,
+        "r": 16
+      },
+      "assetPath": "assets/environment/sprites/weeds.png"
+    },
+    {
+      "id": "grove_forage_wood_1",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 4,
+        "r": 7
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 55,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 5,
+        "r": 7
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "grove_forage_wood_2",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 3,
+        "r": 11
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 58,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 4,
+        "r": 11
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "grove_forage_wood_3",
+      "asset": "fallen_branches",
+      "cell": {
+        "c": 18,
+        "r": 17
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "wood",
+        "toolId": "axe",
+        "quantity": 5,
+        "respawnSeconds": 61,
+        "restorationFirstClear": false,
+        "xp": 5
+      },
+      "approach": {
+        "c": 19,
+        "r": 17
+      },
+      "assetPath": "assets/environment/sprites/fallen_branches.png"
+    },
+    {
+      "id": "grove_forage_stone_1",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 11,
+        "r": 4
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 65,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 10,
+        "r": 4
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "grove_forage_stone_2",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 8,
+        "r": 16
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 68,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 7,
+        "r": 16
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    },
+    {
+      "id": "grove_forage_stone_3",
+      "asset": "stone_resource",
+      "cell": {
+        "c": 16,
+        "r": 17
+      },
+      "kind": "resource",
+      "collisionCells": [],
+      "displaySize": [
+        58,
+        48
+      ],
+      "action": "gather",
+      "resource": {
+        "itemId": "stone",
+        "toolId": "pickaxe",
+        "quantity": 4,
+        "respawnSeconds": 71,
+        "restorationFirstClear": false,
+        "xp": 4
+      },
+      "approach": {
+        "c": 17,
+        "r": 17
+      },
+      "assetPath": "assets/environment/sprites/stone_resource.png"
+    }
+  ],
+  "plots": [
+    {
+      "id": "grove_plot_01",
+      "cell": {
+        "c": 14,
+        "r": 8
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 15,
+        "r": 8
+      }
+    },
+    {
+      "id": "grove_plot_02",
+      "cell": {
+        "c": 16,
+        "r": 8
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 17,
+        "r": 8
+      }
+    },
+    {
+      "id": "grove_plot_03",
+      "cell": {
+        "c": 18,
+        "r": 8
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 19,
+        "r": 8
+      }
+    },
+    {
+      "id": "grove_plot_04",
+      "cell": {
+        "c": 14,
+        "r": 10
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 15,
+        "r": 10
+      }
+    },
+    {
+      "id": "grove_plot_05",
+      "cell": {
+        "c": 16,
+        "r": 10
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 17,
+        "r": 10
+      }
+    },
+    {
+      "id": "grove_plot_06",
+      "cell": {
+        "c": 18,
+        "r": 10
+      },
+      "initial": {
+        "prepared": false,
+        "seedId": null,
+        "wateredAt": null,
+        "plantedAt": null,
+        "stage": 0
+      },
+      "approach": {
+        "c": 19,
+        "r": 10
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": "return_meadow",
+      "objectId": "return_meadow",
+      "cell": {
+        "c": 2,
+        "r": 16
+      },
+      "targetLocation": "meadow",
+      "requiresLevel": 3,
+      "targetSpawn": {
+        "c": 17,
+        "r": 3
+      },
+      "action": "travel",
+      "approach": {
+        "c": 3,
+        "r": 16
+      }
+    }
+  ],
+  "decorZones": [
+    {
+      "c": 7,
+      "r": 13
+    },
+    {
+      "c": 8,
+      "r": 13
+    },
+    {
+      "c": 9,
+      "r": 13
+    },
+    {
+      "c": 13,
+      "r": 15
+    },
+    {
+      "c": 14,
+      "r": 15
+    },
+    {
+      "c": 15,
+      "r": 15
+    },
+    {
+      "c": 16,
+      "r": 15
+    },
+    {
+      "c": 17,
+      "r": 15
+    },
+    {
+      "c": 18,
+      "r": 15
+    }
+  ],
+  "visualLayout": {
+    "pond": {
+      "waterCellsUseTerrain": true,
+      "outline": [
+        {
+          "c": 12.15,
+          "r": 1.55
+        },
+        {
+          "c": 15.8,
+          "r": 1.55
+        },
+        {
+          "c": 16.5,
+          "r": 2.25
+        },
+        {
+          "c": 16.4,
+          "r": 4.1
+        },
+        {
+          "c": 15.65,
+          "r": 4.5
+        },
+        {
+          "c": 12.4,
+          "r": 4.45
+        },
+        {
+          "c": 11.55,
+          "r": 3.65
+        },
+        {
+          "c": 11.6,
+          "r": 2.4
+        }
+      ],
+      "style": "Rounded pool; same continuous water renderer; slightly darker grove tint."
+    }
+  },
+  "schemaVersion": 1,
+  "plotAppearance": {
+    "unpreparedAsset": "plain_grass_tile",
+    "preparedAsset": "bare_soil_tile",
+    "wateredAsset": "watered_soil_tile",
+    "allInitiallyEmpty": true
+  },
+  "dynamicPlacement": {
+    "mode": "freeCell",
+    "rules": "src/game/placement.ts",
+    "suggestedSpots": "decorZones",
+    "forbidOccupiedCells": true
+  }
+}

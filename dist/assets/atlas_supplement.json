@@ -1,0 +1,298 @@
+{
+  "source": "assets/environment/bloom_supplement_atlas.png",
+  "source_dimensions": [
+    1774,
+    887
+  ],
+  "sprites": [
+    {
+      "id": "bare_soil_tile",
+      "file": "assets/environment/sprites/bare_soil_tile.png",
+      "row": 0,
+      "column": 0,
+      "source_rect": [
+        0,
+        0,
+        443,
+        212
+      ],
+      "width": 324,
+      "height": 187,
+      "origin": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "watered_soil_tile",
+      "file": "assets/environment/sprites/watered_soil_tile.png",
+      "row": 0,
+      "column": 1,
+      "source_rect": [
+        443,
+        0,
+        444,
+        212
+      ],
+      "width": 329,
+      "height": 188,
+      "origin": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "plain_grass_tile",
+      "file": "assets/environment/sprites/plain_grass_tile.png",
+      "row": 0,
+      "column": 2,
+      "source_rect": [
+        887,
+        0,
+        443,
+        212
+      ],
+      "width": 332,
+      "height": 185,
+      "origin": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "plain_water_tile",
+      "file": "assets/environment/sprites/plain_water_tile.png",
+      "row": 0,
+      "column": 3,
+      "source_rect": [
+        1330,
+        0,
+        444,
+        212
+      ],
+      "width": 325,
+      "height": 185,
+      "origin": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "weeds",
+      "file": "assets/environment/sprites/weeds.png",
+      "row": 1,
+      "column": 0,
+      "source_rect": [
+        0,
+        212,
+        443,
+        215
+      ],
+      "width": 263,
+      "height": 188,
+      "origin": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "fallen_branches",
+      "file": "assets/environment/sprites/fallen_branches.png",
+      "row": 1,
+      "column": 1,
+      "source_rect": [
+        443,
+        212,
+        444,
+        215
+      ],
+      "width": 267,
+      "height": 159,
+      "origin": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "stone_resource",
+      "file": "assets/environment/sprites/stone_resource.png",
+      "row": 1,
+      "column": 2,
+      "source_rect": [
+        887,
+        212,
+        443,
+        215
+      ],
+      "width": 280,
+      "height": 163,
+      "origin": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "wildflowers",
+      "file": "assets/environment/sprites/wildflowers.png",
+      "row": 1,
+      "column": 3,
+      "source_rect": [
+        1330,
+        212,
+        444,
+        215
+      ],
+      "width": 257,
+      "height": 192,
+      "origin": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "seed_hydrangea",
+      "file": "assets/plants/sprites/seed_hydrangea.png",
+      "row": 2,
+      "column": 0,
+      "source_rect": [
+        0,
+        427,
+        443,
+        236
+      ],
+      "width": 209,
+      "height": 212,
+      "origin": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "seed_lily",
+      "file": "assets/plants/sprites/seed_lily.png",
+      "row": 2,
+      "column": 1,
+      "source_rect": [
+        443,
+        427,
+        444,
+        236
+      ],
+      "width": 209,
+      "height": 212,
+      "origin": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "seed_moonflower",
+      "file": "assets/plants/sprites/seed_moonflower.png",
+      "row": 2,
+      "column": 2,
+      "source_rect": [
+        887,
+        427,
+        443,
+        236
+      ],
+      "width": 209,
+      "height": 212,
+      "origin": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "seed_golden_orchid",
+      "file": "assets/plants/sprites/seed_golden_orchid.png",
+      "row": 2,
+      "column": 3,
+      "source_rect": [
+        1330,
+        427,
+        444,
+        236
+      ],
+      "width": 210,
+      "height": 216,
+      "origin": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "pink_bush",
+      "file": "assets/environment/sprites/pink_bush.png",
+      "row": 3,
+      "column": 0,
+      "source_rect": [
+        0,
+        663,
+        443,
+        224
+      ],
+      "width": 287,
+      "height": 205,
+      "origin": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "glowing_mushrooms",
+      "file": "assets/environment/sprites/glowing_mushrooms.png",
+      "row": 3,
+      "column": 1,
+      "source_rect": [
+        443,
+        663,
+        444,
+        224
+      ],
+      "width": 238,
+      "height": 195,
+      "origin": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "signpost",
+      "file": "assets/environment/sprites/signpost.png",
+      "row": 3,
+      "column": 2,
+      "source_rect": [
+        887,
+        663,
+        443,
+        224
+      ],
+      "width": 184,
+      "height": 207,
+      "origin": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "pathway_tile",
+      "file": "assets/environment/sprites/pathway_tile.png",
+      "row": 3,
+      "column": 3,
+      "source_rect": [
+        1330,
+        663,
+        444,
+        224
+      ],
+      "width": 332,
+      "height": 187,
+      "origin": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "notes": "Use bare_soil_tile for empty beds and watered_soil_tile when watered; all eight species have seed packets between the main and supplemental manifests. Tile images may have different crop aspect/padding; normalize to the actual in-game isometric grid and align diamond faces. Source atlas remains intact."
+}
